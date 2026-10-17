@@ -1,0 +1,22 @@
+# PyTorch
+torch
+torchvision
+
+# Scientific Computing & Graph Algorithms
+numpy
+scipy
+networkx
+
+# Data & Hugging Face
+requests
+huggingface_hub
+zstandard
+tqdm
+
+# ReFinED Entity Linking & AWS/Cache dependencies
+transformers<=4.36.2
+tokenizers==0.15.2
+boto3
+botocore
+lmdb
+git+https://github.com/amazon-science/ReFinED.git
