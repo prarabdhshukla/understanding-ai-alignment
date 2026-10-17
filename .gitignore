@@ -1,4 +1,8 @@
 .vscode
 wikidata5M/
 sampled_subgraph.json
+entity_partition.json
 *.jsonl
+.venv/
+__pycache__/
+*.pyc
