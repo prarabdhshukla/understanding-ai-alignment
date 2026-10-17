@@ -1,3 +1,4 @@
 .vscode
 wikidata5M/
 sampled_subgraph.json
+*.jsonl
