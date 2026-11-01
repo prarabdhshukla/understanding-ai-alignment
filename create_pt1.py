@@ -26,7 +26,7 @@ def get_dolma_shard_list(repo_id: str = REPO_ID, seed: int = SEED) -> Tuple[List
     List and shuffle shards for Wikipedia and Common Crawl.
     """
     api = HfApi()
-    all_files = api.list_repo_files(repo_id=repo_id, repo_type="dataset")
+    all_files = sorted(api.list_repo_files(repo_id=repo_id, repo_type="dataset"))
 
     wiki_shards = [f for f in all_files if "wiki-en" in f and f.endswith(".jsonl.zst")]
     cc_shards = [f for f in all_files if "common_crawl" in f and f.endswith(".jsonl.zst")]
