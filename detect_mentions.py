@@ -18,9 +18,6 @@ import torch
 from refined.inference.processor import Refined
 
 
-REFINED_DATA_DIR = os.environ.get("REFINED_DATA_DIR", os.path.join(os.path.expanduser("~"), ".cache", "refined"))
-
-
 def load_subgraph_entities(subgraph_path: str) -> Set[str]:
     """Load target entity QIDs from sampled_subgraph.json."""
     with open(subgraph_path, "r", encoding="utf-8") as f:
@@ -152,19 +149,22 @@ def main():
     parser.add_argument("--rank", type=int, default=0, help="Worker rank index (for multi-GPU)")
     parser.add_argument("--world_size", type=int, default=1, help="Total number of workers")
     parser.add_argument("--device", type=str, default="cuda" if torch.cuda.is_available() else "cpu", help="Torch device")
+    parser.add_argument("--refined_data_dir", type=str, default=os.environ.get("REFINED_DATA_DIR", os.path.join(os.path.expanduser("~"), ".cache", "refined")), help="Download directory for the ReFinED model")
     args = parser.parse_args()
 
     print(f"Worker Rank: {args.rank}/{args.world_size} on Device: {args.device}")
+
+    os.makedirs(args.refined_data_dir, exist_ok=True)
 
     # 1. Load target entities
     target_entities = load_subgraph_entities(args.subgraph_path)
 
     # 2. Initialize ReFinED
-    print(f"Loading ReFinED model from {REFINED_DATA_DIR}...")
+    print(f"Loading ReFinED model from {args.refined_data_dir}...")
     refined = Refined.from_pretrained(
         model_name="wikipedia_model_with_numbers",
         entity_set="wikipedia",
-        data_dir=REFINED_DATA_DIR,
+        data_dir=args.refined_data_dir,
         device=args.device,
         use_precomputed_descriptions=True
     )
