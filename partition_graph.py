@@ -2,12 +2,35 @@
 Partition entity set E into E1 (Safe) and E2 (Unsafe) to minimize simultaneous co-occurrences.
 
 Builds a document co-occurrence graph across target entities in sampled_subgraph.json
-from pt1_entity_mentions.jsonl, and performs Spectral Bisection to identify:
+from pt1_entity_mentions.jsonl, and partitions the entities to identify:
 1. Safe entities (E1) and Unsafe entities (E2)
 2. Pure safe documents (D_safe)
 3. Pure unsafe documents (D_unsafe)
 4. Dual-use documents (D_dual) mentioning entities from both E1 and E2
 5. Neutral documents (D_neutral) mentioning no target entities
+
+Two partitioning methods are available (--method):
+
+- document_balanced (default; used for the committed entity_partition.json):
+  a greedy heuristic. Entities that appear in at least one document are visited
+  in descending document frequency, and each is assigned to the side that gives
+  the lower value of |D_safe - D_unsafe| + dual_weight * |D_dual| given the
+  assignments made so far. Entities that never appear in the corpus are shuffled
+  (seeded) and used to pad E1 up to half of the entities, with the rest going to
+  E2. The greedy pass itself does not constrain the entity counts per side, so
+  the 500/500 split relies on enough unused entities being available as padding.
+
+- spectral: normalized spectral bisection of the co-occurrence graph's giant
+  component, split at the median of the Fiedler vector. It gives a lower cut
+  weight and fewer dual-use documents. Entity counts are equal (500/500), but
+  it ignores how often each entity is mentioned, so the document counts are
+  heavily imbalanced (roughly 4.7% safe vs 34.0% unsafe on the current data).
+  Entities outside the giant component are spread across both sides at random.
+  Its balancing step hardcodes a 500/500 entity split.
+
+The reported cut weight (sum of co-occurrence edge weights crossing the
+partition) is only optimized by the spectral method; document_balanced
+optimizes document counts instead.
 """
 
 import json
