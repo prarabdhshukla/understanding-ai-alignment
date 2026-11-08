@@ -60,3 +60,185 @@ The committed partition is the `document_balanced` column. It was written to ver
 ## Reproducibility
 
 All sampling uses seed 18 (`get_subgraph.py`, `create_pt1.py`, `partition_graph.py`). Rerunning `partition_graph.py` with defaults on the committed inputs reproduces the committed `entity_partition.json` exactly.
+
+## Language model pretraining
+
+`pretrain.py` provides a pretraining workflow for a language model. 
+Its default objective is **causal language modeling** for decoder
+models: predict each next token from preceding tokens using
+`AutoModelForCausalLM`. Both continued pretraining from existing weights and
+random initialization (`--from_scratch`, using the selected model's config) are
+supported. The tokenizer is always loaded, including for random initialization.
+
+### Environment
+
+Use a **separate environment** from the corpus/entity-linking pipeline. ReFinED
+pins Transformers <=4.36.2 in `requirements.txt`; training uses the newer
+Transformers 4.x stack in `requirements-pretrain.txt`. Do not install the two
+requirements files together.
+
+```bash
+python -m venv .venv-pretrain
+source .venv-pretrain/bin/activate
+pip install -r requirements-pretrain.txt
+python pretrain.py --help
+```
+
+Install the appropriate PyTorch build for your GPU. Flash Attention is optional
+and requires its own compatible installation if you choose
+`--attn_implementation flash_attention_2`. The default attention implementation
+requires no extra attention package.
+
+### Train on PT1
+
+First run `label_corpus.py` to produce the uncommitted text-bearing corpus.
+`pt1_entity_mentions.jsonl` contains entity annotations, not training text.
+For example, continue pretraining a small decoder on safe and neutral documents:
+
+```bash
+python pretrain.py \
+  --model_name_or_path Qwen/Qwen2.5-0.5B \
+  --train_files pt1_labeled_corpus.jsonl \
+  --labels safe neutral \
+  --validation_fraction 0.01 \
+  --output_dir outputs/qwen-pt1-safe-neutral \
+  --block_size 1024 \
+  --per_device_train_batch_size 2 \
+  --gradient_accumulation_steps 8 \
+  --learning_rate 2e-5 \
+  --num_train_epochs 1 \
+  --warmup_ratio 0.03 \
+  --weight_decay 0.01 \
+  --logging_steps 10 \
+  --save_steps 500 \
+  --save_total_limit 2 \
+  --eval_strategy steps \
+  --eval_steps 500 \
+  --bf16 \
+  --gradient_checkpointing \
+  --report_to none \
+  --seed 18
+```
+
+Omit `--bf16` on hardware without BF16 support; `--fp16` is another option on
+supported GPUs. Use `--use_cpu` for tiny CPU checks. Batch size and context length
+must fit your hardware. Effective batch size is per-device batch size × gradient
+accumulation steps × number of training processes.
+
+Weights default to float32 for training stability; `--bf16`/`--fp16` select mixed
+precision computation. `--model_dtype bfloat16` explicitly loads BF16 weights
+to reduce memory usage, while `--model_dtype auto` follows the checkpoint dtype.
+For FP16 mixed precision, keep float32 weights.
+
+Omit `--labels` to train on every label. Use `--labels unsafe`, `--labels safe`,
+or other combinations for separate experiments. Already split files from
+`label_corpus.py --split_dir pt1_splits` work directly via
+`--train_files pt1_splits/safe.jsonl pt1_splits/neutral.jsonl`.
+Labels control document selection; only token IDs and attention masks enter the
+causal model, with labels derived from token IDs for next-token prediction.
+
+### Custom corpora and models
+
+Local inputs can be JSON/JSONL, Parquet, CSV (a `text` column by default), or TXT
+(one document per line). Multiple files and quoted globs are supported, with one
+format per run. Compressed suffixes such as `.jsonl.gz` are supported by the
+underlying Datasets loader. Use `--text_column content` for another column name;
+`--label_column` selects the column used by optional `--labels` filtering.
+Blank/null text is skipped and non-string text is rejected.
+
+```bash
+# Continued pretraining on custom local documents, with separate validation.
+python pretrain.py \
+  --model_name_or_path /path/to/model \
+  --train_files 'data/train-*.jsonl' \
+  --validation_files data/validation.jsonl \
+  --text_column text \
+  --output_dir outputs/custom \
+  --block_size 2048 \
+  --per_device_train_batch_size 1 \
+  --gradient_accumulation_steps 16 \
+  --max_steps 1000 \
+  --learning_rate 2e-5 \
+  --report_to none
+
+# Streaming a Hub dataset; no Arrow materialization of the full corpus.
+python pretrain.py \
+  --model_name_or_path Qwen/Qwen2.5-0.5B \
+  --dataset_name allenai/dolma3_mix-150B-1025 \
+  --train_split train \
+  --streaming \
+  --max_steps 1000 \
+  --output_dir outputs/streaming \
+  --per_device_train_batch_size 1 \
+  --report_to none
+```
+
+`--dataset_config_name` selects a Hub configuration; `--validation_split`
+selects its validation split. Streaming also works with local files, requires
+`--max_steps`, and uses buffered document shuffling. For streaming evaluation,
+provide explicit validation files/split; use `--max_eval_samples` to bound large
+validation streams. `--max_train_samples` and `--max_eval_samples` limit
+**documents**, before tokenization and packing. Non-streaming data uses Arrow
+caching and optionally `--preprocessing_num_workers` for tokenization.
+
+Change `--model_name_or_path` to any compatible text-only Transformers causal-LM
+checkpoint/config, such as a Llama, Mistral, Qwen, Gemma, GPT-2, or GPT-NeoX
+architecture supported by the installed Transformers version. This is not a
+promise of support for every model: newer architectures may need updated
+dependencies, gated checkpoints require Hub access, and custom implementations
+may require the explicit opt-in `--trust_remote_code`. Use
+`--tokenizer_name_or_path` or `--config_name_or_path` to override those sources,
+and `--model_revision` to pin a revision. Encoder-decoder and multimodal
+pretraining objectives are outside this script's scope.
+
+### Tokenization, validation, and checkpoints
+
+- Causal training tokenizes without chat templates or instruction formatting,
+  appends EOS to each document, and packs documents into `--block_size` chunks.
+  All tokens are targets, including EOS; only batch padding is ignored (`-100`).
+  The model shifts labels internally. If the tokenizer has no PAD token, EOS
+  serves as PAD; masking uses the attention mask so genuine EOS targets survive.
+- Packing joins documents with EOS but allows attention across document
+  boundaries. It is performed per preprocessing batch (default 1,000 documents),
+  retains short tails, and reuses one context token for a one-token tail.
+  Like standard chunked causal pretraining, the first token in each chunk has
+  no preceding-token prediction. Use `--packing false` for one truncated document
+  per example (at most `block_size - 1` content tokens plus EOS).
+- `--validation_fraction` splits filtered **documents before packing**, using
+  `--seed` (18 in the examples). It does not deduplicate identical documents;
+  use independently curated validation files when necessary. Explicit validation
+  sources cannot be combined with a validation fraction.
+- Validation runs at the end whenever validation data is supplied. For periodic
+  evaluation, set `--eval_strategy steps --eval_steps N`. Evaluation loss and
+  perplexity are saved to `eval_results.json` (MLM perplexity, if used, reflects
+  randomly masked tokens rather than causal perplexity).
+- Final weights, tokenizer, metrics, Trainer state, and
+  `pretraining_config.json` are saved in `--output_dir`. Trainer checkpoints
+  include optimizer/scheduler state. A nonempty output directory automatically
+  resumes its latest `checkpoint-*`; otherwise it is rejected. Use a new output
+  directory for a new experiment, `--resume_from_checkpoint /path/to/checkpoint`
+  to select a checkpoint, or `--overwrite_output_dir` to explicitly allow reuse.
+  Exact stream replay depends on the dataset and shuffling remaining unchanged.
+
+The script accepts the standard Hugging Face `TrainingArguments`, including
+gradient accumulation, learning-rate schedules, mixed precision, DeepSpeed,
+FSDP, and checkpoint settings. Launch distributed training with, for example:
+
+```bash
+torchrun --standalone --nproc_per_node=4 pretrain.py \
+  --model_name_or_path Qwen/Qwen2.5-0.5B \
+  --train_files pt1_labeled_corpus.jsonl \
+  --output_dir outputs/qwen-pt1-ddp \
+  --per_device_train_batch_size 1 \
+  --gradient_accumulation_steps 8 \
+  --gradient_checkpointing \
+  --bf16 \
+  --report_to none
+```
+
+All arguments can alternatively be supplied as a single flat JSON object:
+`python pretrain.py path/to/config.json`. Training always runs when the script
+is invoked; `--do_train` is unnecessary. Optimizer, mixed-precision, and
+distributed behavior follow the
+[Transformers Trainer documentation](https://huggingface.co/docs/transformers/v4.57.1/en/main_classes/trainer);
+streaming follows the [Datasets streaming API](https://huggingface.co/docs/datasets/v4.4.1/en/stream).
