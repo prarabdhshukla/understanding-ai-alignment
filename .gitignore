@@ -2,7 +2,6 @@
 wikidata5M/
 backup/
 *.jsonl
-!pt1_entity_mentions.jsonl
 .venv/
 __pycache__/
 *.pyc

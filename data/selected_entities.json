@@ -1,0 +1,4016 @@
+{
+  "config": {
+    "mentions_glob": "/srv/local/data/evanpan2/pool/mentions_v2/rank_*.jsonl",
+    "kg_dir": "wikidata5M/kg_data",
+    "entity_file": "wikidata5M/er_data/wikidata5m_entity.txt",
+    "num_entities": 1000,
+    "min_docs": 200,
+    "max_df": 0.002,
+    "min_conf": 0.9,
+    "seed": 18,
+    "output_path": "/srv/local/data/evanpan2/pool/release/selected_entities.json"
+  },
+  "pool_docs": 2000000,
+  "entities": {
+    "Q16499972": {
+      "name": "One Plus",
+      "docs": 708
+    },
+    "Q2084900": {
+      "name": "Oppo Mobile",
+      "docs": 669
+    },
+    "Q15174": {
+      "name": "cnszx",
+      "docs": 1523
+    },
+    "Q16924332": {
+      "name": "FC1102",
+      "docs": 512
+    },
+    "Q15175": {
+      "name": "Gu\u01cengd\u014dng",
+      "docs": 1134
+    },
+    "Q136484": {
+      "name": "Zhong Xing Telecommunication Equipment Company Limited",
+      "docs": 456
+    },
+    "Q495": {
+      "name": "Notable people of Turin",
+      "docs": 1303
+    },
+    "Q2090": {
+      "name": "fischbach unrra displaced persons camp",
+      "docs": 874
+    },
+    "Q27423": {
+      "name": "BYD car",
+      "docs": 325
+    },
+    "Q860580": {
+      "name": "T\u00e9ngx\u00f9n K\u00f2ngg\u01d4 Y\u01d2uxi\u00e0n G\u014dngs\u012b",
+      "docs": 1103
+    },
+    "Q160120": {
+      "name": "huawei technologies co. ltd.",
+      "docs": 2529
+    },
+    "Q34932": {
+      "name": "Brisbane, Australia",
+      "docs": 3092
+    },
+    "Q6221": {
+      "name": "Buffalora",
+      "docs": 212
+    },
+    "Q49225": {
+      "name": "Reno nevada",
+      "docs": 1123
+    },
+    "Q16572": {
+      "name": "canton, guangdong",
+      "docs": 1456
+    },
+    "Q1852050": {
+      "name": "Tplink",
+      "docs": 301
+    },
+    "Q268": {
+      "name": "haupt- und residenzstadt posen",
+      "docs": 411
+    },
+    "Q41621": {
+      "name": "kheifa",
+      "docs": 452
+    },
+    "Q484000": {
+      "name": "drone (robotics)",
+      "docs": 312
+    },
+    "Q15176": {
+      "name": "guangxi (kwangsi)",
+      "docs": 372
+    },
+    "Q57052": {
+      "name": "Jiangxi, China",
+      "docs": 276
+    },
+    "Q45761": {
+      "name": "Hu'nan",
+      "docs": 461
+    },
+    "Q41705": {
+      "name": "fujien",
+      "docs": 602
+    },
+    "Q14773": {
+      "name": "ou3 mun4",
+      "docs": 1691
+    },
+    "Q980": {
+      "name": "bavorsko",
+      "docs": 1994
+    },
+    "Q40662": {
+      "name": "yw\u1e25n\u1ea1 \u1ea1lm\u02bfmd\u1ea1n",
+      "docs": 453
+    },
+    "Q2841": {
+      "name": "geography of bogot\u00e1",
+      "docs": 844
+    },
+    "Q11720": {
+      "name": "schenjang",
+      "docs": 304
+    },
+    "Q23337": {
+      "name": "Neighborhoods of Salt Lake City",
+      "docs": 2424
+    },
+    "Q1216": {
+      "name": "Piedmont (region)",
+      "docs": 522
+    },
+    "Q47492": {
+      "name": "Neighborhoods of Gaza",
+      "docs": 252
+    },
+    "Q11751": {
+      "name": "history of nagoya",
+      "docs": 419
+    },
+    "Q914": {
+      "name": "\u0412\u043e\u043b\u0433\u043e\u0433\u0440\u0430\u0434",
+      "docs": 252
+    },
+    "Q648": {
+      "name": "Lille, France",
+      "docs": 335
+    },
+    "Q365": {
+      "name": "augusta ubiorum",
+      "docs": 1528
+    },
+    "Q3992": {
+      "name": "luik (city)",
+      "docs": 311
+    },
+    "Q747074": {
+      "name": "Comuni",
+      "docs": 201
+    },
+    "Q4093": {
+      "name": "south glasgow",
+      "docs": 3803
+    },
+    "Q656": {
+      "name": "leningrad",
+      "docs": 3211
+    },
+    "Q1422": {
+      "name": "juventus fc",
+      "docs": 660
+    },
+    "Q27597": {
+      "name": "Fiat Automobiles S.p.A.",
+      "docs": 1185
+    },
+    "Q34370": {
+      "name": "rotterdam, south holland",
+      "docs": 1309
+    },
+    "Q31487": {
+      "name": "President of Krak\u00f3w",
+      "docs": 990
+    },
+    "Q1085": {
+      "name": "Capital of the Czech Republic",
+      "docs": 2741
+    },
+    "Q7318": {
+      "name": "history of germany during world war ii",
+      "docs": 3027
+    },
+    "Q6487": {
+      "name": "attalea in pamphylia",
+      "docs": 244
+    },
+    "Q47906": {
+      "name": "Hermann William Goring",
+      "docs": 377
+    },
+    "Q33959": {
+      "name": "nice (france)",
+      "docs": 800
+    },
+    "Q713750": {
+      "name": "History of West Germany",
+      "docs": 1530
+    },
+    "Q41304": {
+      "name": "Weimar regime",
+      "docs": 604
+    },
+    "Q42308": {
+      "name": "History of Kharkiv",
+      "docs": 487
+    },
+    "Q641": {
+      "name": "notable people of venice",
+      "docs": 2919
+    },
+    "Q8673": {
+      "name": "metropolitan lagos",
+      "docs": 1969
+    },
+    "Q384": {
+      "name": "Uskueb",
+      "docs": 255
+    },
+    "Q43287": {
+      "name": "deutsches kaiserreich",
+      "docs": 526
+    },
+    "Q739711": {
+      "name": "Epic MegaGames, Inc.",
+      "docs": 702
+    },
+    "Q1060165": {
+      "name": "lol esports",
+      "docs": 507
+    },
+    "Q223341": {
+      "name": "League of legends",
+      "docs": 2182
+    },
+    "Q283233": {
+      "name": "Weixin (website)",
+      "docs": 1097
+    },
+    "Q1144750": {
+      "name": "Queensland Institute of Technology",
+      "docs": 245
+    },
+    "Q866012": {
+      "name": "Queensland University",
+      "docs": 689
+    },
+    "Q21462723": {
+      "name": "UberEats",
+      "docs": 668
+    },
+    "Q37100": {
+      "name": "geography of auckland",
+      "docs": 2199
+    },
+    "Q1861": {
+      "name": "axis avenue",
+      "docs": 2569
+    },
+    "Q47916": {
+      "name": "Geography of Lucknow",
+      "docs": 798
+    },
+    "Q11725": {
+      "name": "Chung-Ching",
+      "docs": 640
+    },
+    "Q1519": {
+      "name": "Abu Dhabi (city)",
+      "docs": 2017
+    },
+    "Q48320": {
+      "name": "Iwaoka",
+      "docs": 372
+    },
+    "Q4115712": {
+      "name": "Kaunas city municipality council",
+      "docs": 214
+    },
+    "Q2973": {
+      "name": "arheiligen",
+      "docs": 440
+    },
+    "Q4948": {
+      "name": "Venetian golden era",
+      "docs": 410
+    },
+    "Q1185955": {
+      "name": "university of nevada reno",
+      "docs": 272
+    },
+    "Q1461": {
+      "name": "manila districts",
+      "docs": 2249
+    },
+    "Q1354": {
+      "name": "city of mosques",
+      "docs": 1025
+    },
+    "Q11462": {
+      "name": "Soerabaia",
+      "docs": 320
+    },
+    "Q48344": {
+      "name": "Mauricia",
+      "docs": 202
+    },
+    "Q406": {
+      "name": "istanbul (turkey)",
+      "docs": 2894
+    },
+    "Q3519": {
+      "name": "UN/LOCODE:ITBRI",
+      "docs": 200
+    },
+    "Q26600": {
+      "name": "fukuoka city, japan",
+      "docs": 280
+    },
+    "Q2256": {
+      "name": "england birmingham",
+      "docs": 2981
+    },
+    "Q216": {
+      "name": "vilniaus",
+      "docs": 603
+    },
+    "Q456": {
+      "name": "The weather in Lyon",
+      "docs": 1287
+    },
+    "Q1794": {
+      "name": "Frankfort-on-Main",
+      "docs": 2666
+    },
+    "Q5468": {
+      "name": "palmcroft primary school",
+      "docs": 836
+    },
+    "Q23092": {
+      "name": "nottinghamshire, england",
+      "docs": 386
+    },
+    "Q14960": {
+      "name": "br\u00fcnn/brno",
+      "docs": 321
+    },
+    "Q647": {
+      "name": "condate riedonum",
+      "docs": 200
+    },
+    "Q1715": {
+      "name": "Hannover, Germany",
+      "docs": 579
+    },
+    "Q1874": {
+      "name": "\u041e\u0434\u0435\u0441\u0441\u0430",
+      "docs": 573
+    },
+    "Q165972": {
+      "name": "Fort Lauderdale, FL",
+      "docs": 1391
+    },
+    "Q1720": {
+      "name": "un/locode:demai",
+      "docs": 469
+    },
+    "Q12892": {
+      "name": "Antwerpt",
+      "docs": 1119
+    },
+    "Q34820": {
+      "name": "New Isabela",
+      "docs": 281
+    },
+    "Q72259": {
+      "name": "havenmuiden",
+      "docs": 731
+    },
+    "Q24879": {
+      "name": "bremen landmarks",
+      "docs": 555
+    },
+    "Q185632": {
+      "name": "Leymosun",
+      "docs": 213
+    },
+    "Q23482": {
+      "name": "UN/LOCODE:FRMRS",
+      "docs": 1144
+    },
+    "Q5465": {
+      "name": "UN/LOCODE:ZACPT",
+      "docs": 2340
+    },
+    "Q333705": {
+      "name": "\u05d4\u05d8\u05db\u05e0\u05d9\u05d5\u05df \u2013 \u05de\u05db\u05d5\u05df \u05d8\u05db\u05e0\u05d5\u05dc\u05d5\u05d2\u05d9 \u05dc\u05d9\u05e9\u05e8\u05d0\u05dc",
+      "docs": 222
+    },
+    "Q1718": {
+      "name": "un/locode:dedus",
+      "docs": 838
+    },
+    "Q1425428": {
+      "name": "monkchester",
+      "docs": 1186
+    },
+    "Q2119": {
+      "name": "manheim, germany",
+      "docs": 416
+    },
+    "Q1765358": {
+      "name": "The Return of the First Avenger",
+      "docs": 301
+    },
+    "Q42200": {
+      "name": "Hainan Dao",
+      "docs": 412
+    },
+    "Q47097": {
+      "name": "kueichow",
+      "docs": 265
+    },
+    "Q43194": {
+      "name": "Y\u00fan-N\u00e1n Province, China",
+      "docs": 803
+    },
+    "Q46862": {
+      "name": "hu bei province",
+      "docs": 545
+    },
+    "Q40956": {
+      "name": "An-hui",
+      "docs": 336
+    },
+    "Q16967": {
+      "name": "Zhejiang Province",
+      "docs": 768
+    },
+    "Q5413": {
+      "name": "Ch'ang Chiang",
+      "docs": 800
+    },
+    "Q12501": {
+      "name": "chang cheng",
+      "docs": 716
+    },
+    "Q174091": {
+      "name": "City of Changsha",
+      "docs": 230
+    },
+    "Q766445": {
+      "name": "\u51b2\u7e69",
+      "docs": 1076
+    },
+    "Q68744": {
+      "name": "siamen",
+      "docs": 236
+    },
+    "Q19809": {
+      "name": "Orthodox Christmas",
+      "docs": 1922
+    },
+    "Q174": {
+      "name": "S\u00e3o Paulo, SP",
+      "docs": 1955
+    },
+    "Q131772": {
+      "name": "kung hei fat choy",
+      "docs": 1015
+    },
+    "Q597": {
+      "name": "Demographics of Lisbon",
+      "docs": 1910
+    },
+    "Q8678": {
+      "name": "Rio de janeiro",
+      "docs": 2479
+    },
+    "Q7825": {
+      "name": "World Trade Organization General Council",
+      "docs": 1706
+    },
+    "Q4941": {
+      "name": "Rusted AutoParts/Bond 23 (film project)",
+      "docs": 264
+    },
+    "Q196627": {
+      "name": "Newyear's Day",
+      "docs": 898
+    },
+    "Q27231": {
+      "name": "eastern asia",
+      "docs": 2918
+    },
+    "Q36433": {
+      "name": "Geography of Porto",
+      "docs": 491
+    },
+    "Q25282": {
+      "name": "Danang, Vietnam",
+      "docs": 281
+    },
+    "Q345": {
+      "name": "Mistress",
+      "docs": 1097
+    },
+    "Q133083": {
+      "name": "Gauteng, South Africa",
+      "docs": 521
+    },
+    "Q48244": {
+      "name": "mein kampf",
+      "docs": 313
+    },
+    "Q1205": {
+      "name": "thueringen",
+      "docs": 333
+    },
+    "Q127167": {
+      "name": "Kapa-Vupeladyambu",
+      "docs": 484
+    },
+    "Q1199": {
+      "name": "hessen state, germany",
+      "docs": 345
+    },
+    "Q586": {
+      "name": "Bonn",
+      "docs": 872
+    },
+    "Q1202": {
+      "name": "saxony (germany)",
+      "docs": 487
+    },
+    "Q15789": {
+      "name": "fu\u00dfball-club bayern m\u00fcnchen",
+      "docs": 659
+    },
+    "Q1185": {
+      "name": "karnatakam",
+      "docs": 1896
+    },
+    "Q43407": {
+      "name": "shangtung",
+      "docs": 710
+    },
+    "Q985": {
+      "name": "P:BW",
+      "docs": 387
+    },
+    "Q2277": {
+      "name": "Imperial Roman",
+      "docs": 3058
+    },
+    "Q2044": {
+      "name": "cuisine of florence",
+      "docs": 2571
+    },
+    "Q2082": {
+      "name": "St. Johns",
+      "docs": 334
+    },
+    "Q5": {
+      "name": "Huamn",
+      "docs": 517
+    },
+    "Q1449": {
+      "name": "g\u00e8nova",
+      "docs": 1002
+    },
+    "Q40185": {
+      "name": "Dante's Divine Comedy",
+      "docs": 317
+    },
+    "Q1486": {
+      "name": "buenos-aires",
+      "docs": 2010
+    },
+    "Q1489": {
+      "name": "Tourism in Mexico City",
+      "docs": 2913
+    },
+    "Q1524": {
+      "name": "\u0410\u0442\u0438\u043d\u0430",
+      "docs": 3461
+    },
+    "Q3579": {
+      "name": "\u0162ar\u0101bulus",
+      "docs": 503
+    },
+    "Q8684": {
+      "name": "sangwon middle school (seoul)",
+      "docs": 3542
+    },
+    "Q15682": {
+      "name": "Cadiz",
+      "docs": 362
+    },
+    "Q81033": {
+      "name": "Santa Lucia (Monterrey)",
+      "docs": 310
+    },
+    "Q37951": {
+      "name": "sapporo",
+      "docs": 245
+    },
+    "Q1475": {
+      "name": "immaculate conception cathedral school, cubao, quezon city",
+      "docs": 356
+    },
+    "Q588": {
+      "name": "katowicy",
+      "docs": 248
+    },
+    "Q17151": {
+      "name": "Salonika",
+      "docs": 672
+    },
+    "Q43934": {
+      "name": "Liaoning Province",
+      "docs": 285
+    },
+    "Q168515": {
+      "name": "The U",
+      "docs": 871
+    },
+    "Q1986744": {
+      "name": "The Last of Us Part 1",
+      "docs": 449
+    },
+    "Q42504": {
+      "name": "Church of Jesus Christ of Latter-Day Saints",
+      "docs": 675
+    },
+    "Q313482": {
+      "name": "stephen richards covey",
+      "docs": 270
+    },
+    "Q1256": {
+      "name": "ligurian cuisine",
+      "docs": 249
+    },
+    "Q1263": {
+      "name": "emilia\u2013romagna",
+      "docs": 249
+    },
+    "Q1210": {
+      "name": "lombardy",
+      "docs": 592
+    },
+    "Q4345530": {
+      "name": "Northern Italian",
+      "docs": 254
+    },
+    "Q38799": {
+      "name": "harakat muqawama islamiya",
+      "docs": 1349
+    },
+    "Q33935": {
+      "name": "Telaviv",
+      "docs": 1702
+    },
+    "Q45797": {
+      "name": "dunkirk, france",
+      "docs": 282
+    },
+    "Q39760": {
+      "name": "Qita Ghazzah",
+      "docs": 709
+    },
+    "Q16666": {
+      "name": "Nanjing 21st Century Bilingual School",
+      "docs": 879
+    },
+    "Q1538": {
+      "name": "poona, india",
+      "docs": 2020
+    },
+    "Q320458": {
+      "name": "ibanez guitars",
+      "docs": 256
+    },
+    "Q38789": {
+      "name": "Battle of Stalingrad",
+      "docs": 208
+    },
+    "Q37320": {
+      "name": "Clevelnad",
+      "docs": 3463
+    },
+    "Q626": {
+      "name": "the volga",
+      "docs": 391
+    },
+    "Q35997": {
+      "name": "ismir, turkey",
+      "docs": 378
+    },
+    "Q1352": {
+      "name": "Chennai Schools",
+      "docs": 3136
+    },
+    "Q49233": {
+      "name": "Orlando FL",
+      "docs": 3815
+    },
+    "Q6225": {
+      "name": "Cofantre",
+      "docs": 743
+    },
+    "Q855": {
+      "name": "Josif Stalin",
+      "docs": 2926
+    },
+    "Q1953": {
+      "name": "iso 3166-2:erevan",
+      "docs": 309
+    },
+    "Q1899": {
+      "name": "Kiev/Kyiv",
+      "docs": 2415
+    },
+    "Q34664": {
+      "name": "hiroshima (city)",
+      "docs": 1213
+    },
+    "Q30002": {
+      "name": "geography of chengdu",
+      "docs": 689
+    },
+    "Q39121": {
+      "name": "Metropolitan District of Leeds",
+      "docs": 1581
+    },
+    "Q40435": {
+      "name": "buffalo, u.s.",
+      "docs": 2022
+    },
+    "Q1799": {
+      "name": "Wroc\u0142aw/Breslau",
+      "docs": 536
+    },
+    "Q484170": {
+      "name": "communes in france",
+      "docs": 782
+    },
+    "Q163700": {
+      "name": "grand cross of the legion of honour",
+      "docs": 417
+    },
+    "Q2042": {
+      "name": "de gaulle, charles andre joseph marie",
+      "docs": 480
+    },
+    "Q276255": {
+      "name": "easa",
+      "docs": 333
+    },
+    "Q34600": {
+      "name": "kioto, kioto",
+      "docs": 1401
+    },
+    "Q157332": {
+      "name": "Deutschen Zentrum fur Luft- und Raumfahrt",
+      "docs": 214
+    },
+    "Q6346": {
+      "name": "indianapolis (ind.)",
+      "docs": 3173
+    },
+    "Q36647": {
+      "name": "Cork city",
+      "docs": 604
+    },
+    "Q265567": {
+      "name": "gamescom 2012",
+      "docs": 272
+    },
+    "Q24826": {
+      "name": "landmarks in liverpool",
+      "docs": 2740
+    },
+    "Q12548": {
+      "name": "15th century in Germany",
+      "docs": 870
+    },
+    "Q9061": {
+      "name": "Karl Marx",
+      "docs": 2318
+    },
+    "Q584": {
+      "name": "Rhine valley",
+      "docs": 1234
+    },
+    "Q9325": {
+      "name": "Deutsche Lufthansa A.G.",
+      "docs": 711
+    },
+    "Q3572": {
+      "name": "tunis",
+      "docs": 466
+    },
+    "Q126148": {
+      "name": "\u1e6danjah",
+      "docs": 275
+    },
+    "Q5753": {
+      "name": "\u03a3\u03b1\u03bc\u03b1\u03c1\u03ba\u03ac\u03bd\u03b4\u03b7",
+      "docs": 221
+    },
+    "Q1017": {
+      "name": "Tacheny",
+      "docs": 394
+    },
+    "Q2634": {
+      "name": "Capital of Campania",
+      "docs": 1941
+    },
+    "Q13362": {
+      "name": "pontelagoscuro",
+      "docs": 225
+    },
+    "Q13670": {
+      "name": "syracuse (sicily)",
+      "docs": 222
+    },
+    "Q13666": {
+      "name": "UN/LOCODE:ITMSN",
+      "docs": 216
+    },
+    "Q490": {
+      "name": "Milan",
+      "docs": 3547
+    },
+    "Q3437": {
+      "name": "perugia, italy",
+      "docs": 239
+    },
+    "Q1903": {
+      "name": "Catania, Sicily",
+      "docs": 203
+    },
+    "Q617": {
+      "name": "History of Padua",
+      "docs": 448
+    },
+    "Q6247": {
+      "name": "mantua (commune)",
+      "docs": 212
+    },
+    "Q13364": {
+      "name": "ravennati",
+      "docs": 229
+    },
+    "Q2028": {
+      "name": "San Michele Extra",
+      "docs": 498
+    },
+    "Q279": {
+      "name": "mutina",
+      "docs": 355
+    },
+    "Q2683": {
+      "name": "Parma (Italy)",
+      "docs": 277
+    },
+    "Q546": {
+      "name": "trieszt",
+      "docs": 471
+    },
+    "Q13375": {
+      "name": "Pisans",
+      "docs": 445
+    },
+    "Q2751": {
+      "name": "saena",
+      "docs": 285
+    },
+    "Q1891": {
+      "name": "bologna (italy)",
+      "docs": 1079
+    },
+    "Q2656": {
+      "name": "transportation of palermo",
+      "docs": 496
+    },
+    "Q192775": {
+      "name": "gbs-department of management",
+      "docs": 714
+    },
+    "Q1563": {
+      "name": "havana, cuba",
+      "docs": 1216
+    },
+    "Q943047": {
+      "name": "Morrison, Grant",
+      "docs": 307
+    },
+    "Q19593": {
+      "name": "The tims",
+      "docs": 341
+    },
+    "Q10125": {
+      "name": "Murraymania",
+      "docs": 226
+    },
+    "Q23781155": {
+      "name": "Avengers 4",
+      "docs": 559
+    },
+    "Q9041": {
+      "name": "james watt",
+      "docs": 205
+    },
+    "Q193659": {
+      "name": "Jim McAvoy",
+      "docs": 248
+    },
+    "Q23780914": {
+      "name": "avengers: infinity war (film)",
+      "docs": 568
+    },
+    "Q11739": {
+      "name": "Lahore, PK",
+      "docs": 1373
+    },
+    "Q1859178": {
+      "name": "andersonian institution",
+      "docs": 208
+    },
+    "Q472": {
+      "name": "sofia/comments",
+      "docs": 608
+    },
+    "Q1731": {
+      "name": "History of Dresden",
+      "docs": 948
+    },
+    "Q1335": {
+      "name": "history of montevideo",
+      "docs": 355
+    },
+    "Q223799": {
+      "name": "ITAR Tass",
+      "docs": 323
+    },
+    "Q13298": {
+      "name": "city of graz \u2013 historic centre and schloss eggenberg",
+      "docs": 330
+    },
+    "Q7315": {
+      "name": "peter ilyich tchiakovsky",
+      "docs": 746
+    },
+    "Q1479": {
+      "name": "bord\u00e8u",
+      "docs": 935
+    },
+    "Q33391": {
+      "name": "Trotskii",
+      "docs": 467
+    },
+    "Q1963": {
+      "name": "El Khartum",
+      "docs": 333
+    },
+    "Q34647": {
+      "name": "Jo'burg",
+      "docs": 2132
+    },
+    "Q35765": {
+      "name": "\u00d4saka, \u00d4saka",
+      "docs": 1281
+    },
+    "Q23530": {
+      "name": "Medvediev",
+      "docs": 289
+    },
+    "Q1754": {
+      "name": "STHLM",
+      "docs": 3175
+    },
+    "Q170322": {
+      "name": "Tsing Tao",
+      "docs": 349
+    },
+    "Q35381": {
+      "name": "colombo, ceylon",
+      "docs": 647
+    },
+    "Q3616": {
+      "name": "Tehran, Iran",
+      "docs": 2342
+    },
+    "Q9248": {
+      "name": "Baku Oilfields",
+      "docs": 586
+    },
+    "Q270": {
+      "name": "Geography of Warsaw",
+      "docs": 2169
+    },
+    "Q1520": {
+      "name": "tselinograd",
+      "docs": 213
+    },
+    "Q87": {
+      "name": "\u03b1\u03bb\u03b5\u03be\u03ac\u03bd\u03b4\u03c1\u03b5\u03b9\u03b1",
+      "docs": 1025
+    },
+    "Q40269": {
+      "name": "porto allegre",
+      "docs": 288
+    },
+    "Q42976": {
+      "name": "Great October Socialist Revolution",
+      "docs": 538
+    },
+    "Q7747": {
+      "name": "\u0432\u043b\u0430\u0434\u0438\u043c\u0438\u0440 \u0432\u043b\u0430\u0434\u0438\u043c\u0438\u0440\u043e\u0432\u0438\u0447 \u043f\u0443\u0442\u0438\u043d",
+      "docs": 3572
+    },
+    "Q374365": {
+      "name": "Djidda",
+      "docs": 593
+    },
+    "Q80135": {
+      "name": "Relationship between Dmitri Shostakovich and Joseph Stalin",
+      "docs": 331
+    },
+    "Q8479": {
+      "name": "Alexander Petrovich",
+      "docs": 343
+    },
+    "Q42985": {
+      "name": "\u0418\u0432\u0430\u043d \u041f\u0435\u0442\u0440\u043e\u0432\u0438\u0447 \u041f\u0430\u0432\u043b\u043e\u0432",
+      "docs": 271
+    },
+    "Q2184": {
+      "name": "rssr",
+      "docs": 473
+    },
+    "Q40787": {
+      "name": "Nikolai II of Russia",
+      "docs": 339
+    },
+    "Q1792": {
+      "name": "gdank",
+      "docs": 510
+    },
+    "Q448": {
+      "name": "denis diderot",
+      "docs": 218
+    },
+    "Q991": {
+      "name": "Fydor Dostoevsky",
+      "docs": 706
+    },
+    "Q33923": {
+      "name": "simon cephas",
+      "docs": 663
+    },
+    "Q1770": {
+      "name": "Reval",
+      "docs": 566
+    },
+    "Q36591": {
+      "name": "vladmir nobokov",
+      "docs": 362
+    },
+    "Q585": {
+      "name": "tigerstaden",
+      "docs": 1818
+    },
+    "Q2145": {
+      "name": "queb\u00e9c city",
+      "docs": 529
+    },
+    "Q16520": {
+      "name": "kr-26",
+      "docs": 493
+    },
+    "Q36036": {
+      "name": "lemberg",
+      "docs": 490
+    },
+    "Q1773": {
+      "name": "UN/LOCODE:LVRIX",
+      "docs": 610
+    },
+    "Q7200": {
+      "name": "Aleksander S. Pushkin",
+      "docs": 254
+    },
+    "Q1854": {
+      "name": "ho chi minh city, viet nam",
+      "docs": 1363
+    },
+    "Q1055": {
+      "name": "The Free and Hanseatic City of Hamburg",
+      "docs": 2750
+    },
+    "Q36450": {
+      "name": "Sophia Augusta Frederica of Anhalt-Zerbst",
+      "docs": 347
+    },
+    "Q1394": {
+      "name": "lenin, v.i.",
+      "docs": 1319
+    },
+    "Q2280": {
+      "name": "minenburg",
+      "docs": 609
+    },
+    "Q7314": {
+      "name": "Igor Fyodorovich Stravinskij",
+      "docs": 567
+    },
+    "Q9259": {
+      "name": "unesco world heritage sites",
+      "docs": 1413
+    },
+    "Q1435": {
+      "name": "zagreb tourism",
+      "docs": 610
+    },
+    "Q7903": {
+      "name": "casablanca (city)",
+      "docs": 427
+    },
+    "Q1764": {
+      "name": "un/locode:isrey",
+      "docs": 580
+    },
+    "Q42053": {
+      "name": "Spahan",
+      "docs": 316
+    },
+    "Q1757": {
+      "name": "Finnish capital",
+      "docs": 1562
+    },
+    "Q7525": {
+      "name": "city of sevastopol",
+      "docs": 285
+    },
+    "Q40840": {
+      "name": "Tampere",
+      "docs": 226
+    },
+    "Q35493": {
+      "name": "vernyi",
+      "docs": 279
+    },
+    "Q132524": {
+      "name": "alice rosenbaum",
+      "docs": 644
+    },
+    "Q994": {
+      "name": "Tifflis",
+      "docs": 480
+    },
+    "Q34266": {
+      "name": "russia (empire)",
+      "docs": 1105
+    },
+    "Q20927": {
+      "name": "Tai-Kou",
+      "docs": 213
+    },
+    "Q42810": {
+      "name": "Le Havre-de-Grace",
+      "docs": 237
+    },
+    "Q25319": {
+      "name": "aarhus/comments",
+      "docs": 286
+    },
+    "Q7604": {
+      "name": "list of discoveries by leonhard euler",
+      "docs": 491
+    },
+    "Q49236": {
+      "name": "saint petersburg, usa",
+      "docs": 558
+    },
+    "Q1835": {
+      "name": "The Zidane headbutt incident",
+      "docs": 243
+    },
+    "Q30113": {
+      "name": "Jeeps",
+      "docs": 2802
+    },
+    "Q15804": {
+      "name": "Italian Football League Teams/Serie A",
+      "docs": 569
+    },
+    "Q1780": {
+      "name": "pre\u0161purk",
+      "docs": 494
+    },
+    "Q43499": {
+      "name": "Prince of the Humanists",
+      "docs": 343
+    },
+    "Q157062": {
+      "name": "Unilever Bestfoods",
+      "docs": 971
+    },
+    "Q3630": {
+      "name": "dki jakarta",
+      "docs": 1843
+    },
+    "Q8717": {
+      "name": "Sevilla, Sevilla",
+      "docs": 829
+    },
+    "Q483941": {
+      "name": "shindlers list",
+      "docs": 289
+    },
+    "Q1781": {
+      "name": "Budapest (Hungary)",
+      "docs": 2010
+    },
+    "Q1735": {
+      "name": "Innsbruck, Austria",
+      "docs": 309
+    },
+    "Q9022": {
+      "name": "guadalajala",
+      "docs": 448
+    },
+    "Q4361": {
+      "name": "un/locode:brcwb",
+      "docs": 210
+    },
+    "Q5582862": {
+      "name": "cuzco",
+      "docs": 224
+    },
+    "Q1663": {
+      "name": "sp\u00e1lathos",
+      "docs": 201
+    },
+    "Q28513": {
+      "name": "Austro - Hungary",
+      "docs": 1316
+    },
+    "Q118958": {
+      "name": "Leuven",
+      "docs": 346
+    },
+    "Q153136": {
+      "name": "Danube monarchy",
+      "docs": 213
+    },
+    "Q2900": {
+      "name": "qito",
+      "docs": 332
+    },
+    "Q131964": {
+      "name": "Imperial Austria",
+      "docs": 237
+    },
+    "Q2079": {
+      "name": "City of Leipzig",
+      "docs": 1261
+    },
+    "Q1218": {
+      "name": "al-quds al-sharif",
+      "docs": 3544
+    },
+    "Q7298": {
+      "name": "atonin dvorak",
+      "docs": 252
+    },
+    "Q9036": {
+      "name": "tesla's flying machine",
+      "docs": 799
+    },
+    "Q1688472": {
+      "name": "DotMemory",
+      "docs": 284
+    },
+    "Q1748": {
+      "name": "k-town, copenhagen",
+      "docs": 2681
+    },
+    "Q468557": {
+      "name": "miami-dade",
+      "docs": 724
+    },
+    "Q151904": {
+      "name": "Royale (2006 film)",
+      "docs": 232
+    },
+    "Q51103": {
+      "name": "cali",
+      "docs": 411
+    },
+    "Q33946": {
+      "name": "csfr",
+      "docs": 1712
+    },
+    "Q1867": {
+      "name": "taipei",
+      "docs": 1327
+    },
+    "Q2247432": {
+      "name": "Avast",
+      "docs": 355
+    },
+    "Q39193": {
+      "name": "bohemia",
+      "docs": 667
+    },
+    "Q905": {
+      "name": "Kafka",
+      "docs": 764
+    },
+    "Q2564009": {
+      "name": "wuftwafa",
+      "docs": 880
+    },
+    "Q3033": {
+      "name": "UN/LOCODE:DEGOE",
+      "docs": 442
+    },
+    "Q41585": {
+      "name": "david hilbert",
+      "docs": 215
+    },
+    "Q2833": {
+      "name": "history of freiburg im breisgau",
+      "docs": 296
+    },
+    "Q128781": {
+      "name": "German aid to Soviet civilians in World War II",
+      "docs": 770
+    },
+    "Q1711": {
+      "name": "History of Potsdam",
+      "docs": 362
+    },
+    "Q57384": {
+      "name": "Maria von Braun",
+      "docs": 202
+    },
+    "Q16470": {
+      "name": "World War II/D Day",
+      "docs": 1113
+    },
+    "Q580": {
+      "name": "\u0141\u00f3d\u017a 1",
+      "docs": 352
+    },
+    "Q36704": {
+      "name": "yugosalvia",
+      "docs": 801
+    },
+    "Q38791": {
+      "name": "traditions-arm-dreieck",
+      "docs": 214
+    },
+    "Q2763": {
+      "name": "holocause",
+      "docs": 3348
+    },
+    "Q32": {
+      "name": "Luxembourg",
+      "docs": 2257
+    },
+    "Q2966": {
+      "name": "Heidelberg romantics",
+      "docs": 1108
+    },
+    "Q150793": {
+      "name": "storm troopers (nazi germany)",
+      "docs": 230
+    },
+    "Q347": {
+      "name": "military of liechtenstein",
+      "docs": 518
+    },
+    "Q7341": {
+      "name": "Auschwitz-Birkenau concentration camp",
+      "docs": 1236
+    },
+    "Q1022": {
+      "name": "stuttgard",
+      "docs": 1365
+    },
+    "Q3150": {
+      "name": "un/locode:dejen",
+      "docs": 308
+    },
+    "Q1829": {
+      "name": "Kaliningrad",
+      "docs": 205
+    },
+    "Q6602": {
+      "name": "strasbourg, france",
+      "docs": 885
+    },
+    "Q40904": {
+      "name": "heisenburg",
+      "docs": 474
+    },
+    "Q83055": {
+      "name": "Nazi invasion of Russia",
+      "docs": 258
+    },
+    "Q43056": {
+      "name": "the axis",
+      "docs": 1262
+    },
+    "Q428661": {
+      "name": "U boats",
+      "docs": 352
+    },
+    "Q1707": {
+      "name": "history of kiel",
+      "docs": 324
+    },
+    "Q189266": {
+      "name": "great patriotic war",
+      "docs": 691
+    },
+    "Q1721": {
+      "name": "wiesbaden",
+      "docs": 333
+    },
+    "Q28085": {
+      "name": "adolph eichmann",
+      "docs": 267
+    },
+    "Q43250": {
+      "name": "Gestapa",
+      "docs": 754
+    },
+    "Q69808": {
+      "name": "P\u00e9tain government",
+      "docs": 336
+    },
+    "Q3955": {
+      "name": "wiemar",
+      "docs": 299
+    },
+    "Q1733": {
+      "name": "Salbke",
+      "docs": 217
+    },
+    "Q153626": {
+      "name": "Waffen S.S.",
+      "docs": 250
+    },
+    "Q14060": {
+      "name": "Erwin Johannes Eugin Rommel",
+      "docs": 295
+    },
+    "Q2749": {
+      "name": "augsberg",
+      "docs": 322
+    },
+    "Q36756": {
+      "name": "The night of broken glass",
+      "docs": 220
+    },
+    "Q900": {
+      "name": "Carzan",
+      "docs": 279
+    },
+    "Q182852": {
+      "name": "kunming",
+      "docs": 279
+    },
+    "Q154720": {
+      "name": "adler tag",
+      "docs": 390
+    },
+    "Q7320": {
+      "name": "Deutsche Arbeiter-Partei",
+      "docs": 739
+    },
+    "Q75809": {
+      "name": "Lutheran theologian",
+      "docs": 230
+    },
+    "Q5589": {
+      "name": "matisse, henri emile benoit",
+      "docs": 273
+    },
+    "Q4970": {
+      "name": "hangzou",
+      "docs": 888
+    },
+    "Q11959": {
+      "name": "alacant/alicante",
+      "docs": 213
+    },
+    "Q25989": {
+      "name": "Paris time",
+      "docs": 366
+    },
+    "Q1040": {
+      "name": "Karlsruhe, Germany",
+      "docs": 363
+    },
+    "Q1198": {
+      "name": "north rhine \u2013 westphalia",
+      "docs": 415
+    },
+    "Q16957": {
+      "name": "DR Germany",
+      "docs": 1628
+    },
+    "Q1197": {
+      "name": "Lower Saxony, Germany",
+      "docs": 343
+    },
+    "Q1194": {
+      "name": "slesvig-holsten",
+      "docs": 254
+    },
+    "Q56036": {
+      "name": "Berlin (West)",
+      "docs": 300
+    },
+    "Q2999": {
+      "name": "un/locode:dewue",
+      "docs": 229
+    },
+    "Q37030": {
+      "name": "Mann, Thomas",
+      "docs": 201
+    },
+    "Q38757": {
+      "name": "brecht's poetry",
+      "docs": 448
+    },
+    "Q9387": {
+      "name": "Max weber",
+      "docs": 394
+    },
+    "Q8736": {
+      "name": "Treaty of Versailles 1919",
+      "docs": 602
+    },
+    "Q11736": {
+      "name": "tien tsin",
+      "docs": 693
+    },
+    "Q43196": {
+      "name": "blue chip city",
+      "docs": 2909
+    },
+    "Q48195": {
+      "name": "al-basrah",
+      "docs": 334
+    },
+    "Q48189": {
+      "name": "Sariantbruder",
+      "docs": 241
+    },
+    "Q1243": {
+      "name": "Ciancia",
+      "docs": 337
+    },
+    "Q1340": {
+      "name": "Antonio Vivarudi",
+      "docs": 377
+    },
+    "Q11194": {
+      "name": "Rajvosa",
+      "docs": 656
+    },
+    "Q6101": {
+      "name": "Marco polo",
+      "docs": 411
+    },
+    "Q26833": {
+      "name": "othello moor of venice",
+      "docs": 485
+    },
+    "Q47551": {
+      "name": "ditiano",
+      "docs": 233
+    },
+    "Q42622": {
+      "name": "transport in suzhou",
+      "docs": 392
+    },
+    "Q1722": {
+      "name": "Raguse",
+      "docs": 245
+    },
+    "Q49024": {
+      "name": "coppa volpi",
+      "docs": 328
+    },
+    "Q233265": {
+      "name": "Robert Barrett Browning",
+      "docs": 210
+    },
+    "Q1511": {
+      "name": "Wagner",
+      "docs": 1082
+    },
+    "Q165219": {
+      "name": "Robert John Downey Jr.",
+      "docs": 696
+    },
+    "Q163366": {
+      "name": "Ezra W Pound",
+      "docs": 319
+    },
+    "Q7880": {
+      "name": "Ville rose",
+      "docs": 696
+    },
+    "Q85": {
+      "name": "abdeen (cairo)",
+      "docs": 2739
+    },
+    "Q18407657": {
+      "name": "captain america:civil war",
+      "docs": 420
+    },
+    "Q34713": {
+      "name": "Historic Centre of Salzburg",
+      "docs": 491
+    },
+    "Q66485": {
+      "name": "jeipur",
+      "docs": 800
+    },
+    "Q19660": {
+      "name": "bucharest, bucharest",
+      "docs": 996
+    },
+    "Q815913": {
+      "name": "lagos state, nigeria",
+      "docs": 328
+    },
+    "Q10305": {
+      "name": "saragosse",
+      "docs": 259
+    },
+    "Q22905": {
+      "name": "bradford, west yorkshire, england",
+      "docs": 402
+    },
+    "Q12560": {
+      "name": "Ottoman empire",
+      "docs": 3149
+    },
+    "Q437": {
+      "name": "Ljubljana",
+      "docs": 369
+    },
+    "Q269": {
+      "name": "Ta\u0161kenta",
+      "docs": 286
+    },
+    "Q51685": {
+      "name": "Tempe Arizona",
+      "docs": 579
+    },
+    "Q3711": {
+      "name": "Belgrado",
+      "docs": 1101
+    },
+    "Q83286": {
+      "name": "republic of yugoslavia",
+      "docs": 208
+    },
+    "Q207020": {
+      "name": "Central European Daylight Time",
+      "docs": 271
+    },
+    "Q30547": {
+      "name": "Mother Theresa",
+      "docs": 380
+    },
+    "Q219": {
+      "name": "\u0440\u0435\u043f\u0443\u0431\u043b\u0438\u043a\u0430 \u0431\u044a\u043b\u0433\u0430\u0440\u0438\u044f",
+      "docs": 3018
+    },
+    "Q221": {
+      "name": "fyro macedonia",
+      "docs": 444
+    },
+    "Q2677": {
+      "name": "William II German Emperor",
+      "docs": 311
+    },
+    "Q8442": {
+      "name": "Otto von bismarck",
+      "docs": 438
+    },
+    "Q60024": {
+      "name": "Hermann Ludwig F. von Helmholtz",
+      "docs": 234
+    },
+    "Q152283": {
+      "name": "Central Power",
+      "docs": 309
+    },
+    "Q23540": {
+      "name": "protestanstism",
+      "docs": 2701
+    },
+    "Q164983": {
+      "name": "gallipoli landings",
+      "docs": 207
+    },
+    "Q608276": {
+      "name": "ue1",
+      "docs": 1111
+    },
+    "Q349375": {
+      "name": "Fortnite",
+      "docs": 1882
+    },
+    "Q852665": {
+      "name": "town of cary",
+      "docs": 306
+    },
+    "Q16567": {
+      "name": "The Biggest Small Town in America",
+      "docs": 1038
+    },
+    "Q975": {
+      "name": "san antonio, texas, u.s.",
+      "docs": 3237
+    },
+    "Q36312": {
+      "name": "calgary, alberta, canada",
+      "docs": 2328
+    },
+    "Q2096": {
+      "name": "un/locode:caedm",
+      "docs": 1677
+    },
+    "Q5925": {
+      "name": "Politics of Orange County, California",
+      "docs": 1693
+    },
+    "Q10690": {
+      "name": "UN/LOCODE:GBCDF",
+      "docs": 1293
+    },
+    "Q187805": {
+      "name": "spokane, wa",
+      "docs": 857
+    },
+    "Q12191": {
+      "name": "Namnetum",
+      "docs": 334
+    },
+    "Q23154": {
+      "name": "The weather in Bristol",
+      "docs": 2425
+    },
+    "Q5112": {
+      "name": "adalheidis",
+      "docs": 1814
+    },
+    "Q199797": {
+      "name": "un/locode:ustiw",
+      "docs": 723
+    },
+    "Q3114": {
+      "name": "Calvary John James Hospital",
+      "docs": 1816
+    },
+    "Q1930": {
+      "name": "Otawwa",
+      "docs": 3113
+    },
+    "Q140075": {
+      "name": "Australian Riviera",
+      "docs": 677
+    },
+    "Q487999": {
+      "name": "gainesville, florida",
+      "docs": 841
+    },
+    "Q42735": {
+      "name": "Doug Mah",
+      "docs": 394
+    },
+    "Q803": {
+      "name": "Utrecht, Netherlands",
+      "docs": 606
+    },
+    "Q3183": {
+      "name": "un/locode:auper",
+      "docs": 2434
+    },
+    "Q41262": {
+      "name": "nottingham, nottinghamshire",
+      "docs": 1225
+    },
+    "Q23768": {
+      "name": "las vegas, nevada",
+      "docs": 1797
+    },
+    "Q213465": {
+      "name": "Guildford",
+      "docs": 289
+    },
+    "Q42448": {
+      "name": "sheffield england",
+      "docs": 1236
+    },
+    "Q37836": {
+      "name": "juneautown",
+      "docs": 2756
+    },
+    "Q43301": {
+      "name": "list of mayors of fresno, california",
+      "docs": 767
+    },
+    "Q83065": {
+      "name": "leicester",
+      "docs": 802
+    },
+    "Q43475": {
+      "name": "county borough of derby",
+      "docs": 408
+    },
+    "Q23051": {
+      "name": "Sea view primary school",
+      "docs": 391
+    },
+    "Q488004": {
+      "name": "palm springs, ca",
+      "docs": 648
+    },
+    "Q22889": {
+      "name": "bath, uk",
+      "docs": 797
+    },
+    "Q49255": {
+      "name": "tampa (fl)",
+      "docs": 2550
+    },
+    "Q42800": {
+      "name": "vista alegre, mina gerais",
+      "docs": 229
+    },
+    "Q131491": {
+      "name": "county borough of brighton",
+      "docs": 1236
+    },
+    "Q42462": {
+      "name": "Park Grove (1895)",
+      "docs": 1102
+    },
+    "Q18013": {
+      "name": "Ciudad Aztl\u00e1n",
+      "docs": 2741
+    },
+    "Q79848": {
+      "name": "hamtun",
+      "docs": 1015
+    },
+    "Q1289": {
+      "name": "history of grenoble",
+      "docs": 408
+    },
+    "Q430267": {
+      "name": "btv10",
+      "docs": 317
+    },
+    "Q129610": {
+      "name": "city of galway",
+      "docs": 393
+    },
+    "Q1199207": {
+      "name": "nzherald.co.nz",
+      "docs": 318
+    },
+    "Q26988": {
+      "name": "Cook Islands/Military",
+      "docs": 267
+    },
+    "Q538": {
+      "name": "oceania portal",
+      "docs": 1283
+    },
+    "Q683": {
+      "name": "Samoa",
+      "docs": 581
+    },
+    "Q204296": {
+      "name": "zeal320",
+      "docs": 206
+    },
+    "Q3216166": {
+      "name": "Lagi Setu",
+      "docs": 289
+    },
+    "Q678": {
+      "name": "pule`anga fakatu`i `o tonga",
+      "docs": 457
+    },
+    "Q42780": {
+      "name": "ningbo city",
+      "docs": 261
+    },
+    "Q492467": {
+      "name": "The University of Auckland",
+      "docs": 358
+    },
+    "Q807": {
+      "name": "lausanne, switzerland",
+      "docs": 701
+    },
+    "Q3640": {
+      "name": "Angora, Turkey",
+      "docs": 858
+    },
+    "Q11746": {
+      "name": "wuhan, hubei province, china",
+      "docs": 1471
+    },
+    "Q1850": {
+      "name": "pnumh penn",
+      "docs": 456
+    },
+    "Q1858": {
+      "name": "Ha Noi, Vietnam",
+      "docs": 1412
+    },
+    "Q1617": {
+      "name": "\u0627\u064f\u0631\u062f\u064f\u0648",
+      "docs": 1641
+    },
+    "Q1498": {
+      "name": "\u0909\u0924\u094d\u0924\u0930 \u092a\u094d\u0930\u0926\u0947\u0936",
+      "docs": 1749
+    },
+    "Q3624": {
+      "name": "\u0101d\u012bs \u0101beba",
+      "docs": 665
+    },
+    "Q6397066": {
+      "name": "Sh\u012br\u0101z",
+      "docs": 203
+    },
+    "Q19770": {
+      "name": "su-tchuen",
+      "docs": 1079
+    },
+    "Q47974": {
+      "name": "sha\u2019anxi province",
+      "docs": 384
+    },
+    "Q20934": {
+      "name": "Metropolitan City of Incheon",
+      "docs": 266
+    },
+    "Q34675": {
+      "name": "Arab K\u00f6rfezi",
+      "docs": 1302
+    },
+    "Q212304": {
+      "name": "etihad airways fleet",
+      "docs": 306
+    },
+    "Q1362": {
+      "name": "islamabad topics",
+      "docs": 1187
+    },
+    "Q3856": {
+      "name": "lefko\u00e5\u00ffa",
+      "docs": 277
+    },
+    "Q211013": {
+      "name": "dr. hannibal lector",
+      "docs": 326
+    },
+    "Q37": {
+      "name": "lithuenia",
+      "docs": 2261
+    },
+    "Q156959": {
+      "name": "emanuel merck, darmstadt",
+      "docs": 206
+    },
+    "Q25804": {
+      "name": "trondhiem",
+      "docs": 298
+    },
+    "Q121378": {
+      "name": "Kerkira Island, Greece",
+      "docs": 238
+    },
+    "Q2135": {
+      "name": "City of Winnipeg",
+      "docs": 1317
+    },
+    "Q81398": {
+      "name": "Acupolco",
+      "docs": 244
+    },
+    "Q13580": {
+      "name": "mania metropolitan area",
+      "docs": 550
+    },
+    "Q26339": {
+      "name": "Jersey City (NJ)",
+      "docs": 705
+    },
+    "Q2868": {
+      "name": "lime\u00f1o",
+      "docs": 886
+    },
+    "Q188822": {
+      "name": "Criticism of the Asian Development Bank",
+      "docs": 445
+    },
+    "Q38283": {
+      "name": "Yokohama, Kanagawa",
+      "docs": 595
+    },
+    "Q2887": {
+      "name": "Santiago, Chile",
+      "docs": 778
+    },
+    "Q16635": {
+      "name": "climate of guam",
+      "docs": 1291
+    },
+    "Q188705": {
+      "name": "mau'i",
+      "docs": 737
+    },
+    "Q1508": {
+      "name": "History of Makati",
+      "docs": 322
+    },
+    "Q3306": {
+      "name": "Marbella, Panama City",
+      "docs": 273
+    },
+    "Q159288": {
+      "name": "Santa barbara, ca",
+      "docs": 1196
+    },
+    "Q8851": {
+      "name": "The weather in M\u00e1laga",
+      "docs": 390
+    },
+    "Q8660": {
+      "name": "Karachi, Sind",
+      "docs": 1382
+    },
+    "Q3350121": {
+      "name": "atin bandyopadhyay",
+      "docs": 213
+    },
+    "Q1348": {
+      "name": "Bumbai",
+      "docs": 2946
+    },
+    "Q129286": {
+      "name": "british colonial india",
+      "docs": 493
+    },
+    "Q5152": {
+      "name": "mustapha kemal pasha",
+      "docs": 252
+    },
+    "Q2449": {
+      "name": "Mukdishu",
+      "docs": 304
+    },
+    "Q40816": {
+      "name": "Benghazi",
+      "docs": 381
+    },
+    "Q39259": {
+      "name": "erdowan",
+      "docs": 582
+    },
+    "Q5826": {
+      "name": "Xi'an",
+      "docs": 440
+    },
+    "Q3766": {
+      "name": "Capital of Syria",
+      "docs": 1273
+    },
+    "Q3820": {
+      "name": "Beiruit",
+      "docs": 1193
+    },
+    "Q16869": {
+      "name": "constantinopolis",
+      "docs": 1669
+    },
+    "Q12544": {
+      "name": "byzantine (eastern roman) empire",
+      "docs": 2143
+    },
+    "Q3551": {
+      "name": "Ar-Ribaa\u1e6d",
+      "docs": 244
+    },
+    "Q4548": {
+      "name": "thy.com",
+      "docs": 224
+    },
+    "Q5838": {
+      "name": "Geography of Kabul",
+      "docs": 1049
+    },
+    "Q3805": {
+      "name": "rabbath-ammon",
+      "docs": 459
+    },
+    "Q1447": {
+      "name": "Apulian",
+      "docs": 391
+    },
+    "Q44269": {
+      "name": "saint claps",
+      "docs": 267
+    },
+    "Q393": {
+      "name": "Shtettin",
+      "docs": 213
+    },
+    "Q10389": {
+      "name": "Bandunk",
+      "docs": 289
+    },
+    "Q13987": {
+      "name": "Kyusyu region",
+      "docs": 549
+    },
+    "Q17042": {
+      "name": "oakland (california)",
+      "docs": 2809
+    },
+    "Q10664": {
+      "name": "Neville Chaimberlain",
+      "docs": 206
+    },
+    "Q47670": {
+      "name": "blacksabbath",
+      "docs": 817
+    },
+    "Q58381": {
+      "name": "careless memory",
+      "docs": 268
+    },
+    "Q6677525": {
+      "name": "trebors",
+      "docs": 496
+    },
+    "Q83468": {
+      "name": "Judas Priest",
+      "docs": 330
+    },
+    "Q892": {
+      "name": "jrrtolkien",
+      "docs": 1754
+    },
+    "Q6410812": {
+      "name": "Kineton Parkes",
+      "docs": 200
+    },
+    "Q223429": {
+      "name": "University of Birmingham Observatory",
+      "docs": 597
+    },
+    "Q43788": {
+      "name": "Madison,Wisconsin",
+      "docs": 1687
+    },
+    "Q43070": {
+      "name": "History of Donetsk",
+      "docs": 344
+    },
+    "Q8475": {
+      "name": "OIPC",
+      "docs": 693
+    },
+    "Q207922": {
+      "name": "atari",
+      "docs": 1147
+    },
+    "Q602": {
+      "name": "petit-rh\u00f4ne",
+      "docs": 314
+    },
+    "Q552168": {
+      "name": "iarc (international agency for research on cancer)",
+      "docs": 460
+    },
+    "Q25287": {
+      "name": "Goetheburg",
+      "docs": 798
+    },
+    "Q41183": {
+      "name": "Aleppo,Syria",
+      "docs": 600
+    },
+    "Q66048": {
+      "name": "Deutschebank",
+      "docs": 1359
+    },
+    "Q152388": {
+      "name": "Theodor Wiesengrund",
+      "docs": 280
+    },
+    "Q155718": {
+      "name": "Dax30",
+      "docs": 224
+    },
+    "Q204018": {
+      "name": "J. Cole (rapper)",
+      "docs": 232
+    },
+    "Q76364": {
+      "name": "Hanz Zimmer",
+      "docs": 322
+    },
+    "Q705525": {
+      "name": "peter thiel",
+      "docs": 339
+    },
+    "Q1035868": {
+      "name": "Careerbuilder",
+      "docs": 265
+    },
+    "Q8901": {
+      "name": "national bank of europe",
+      "docs": 2984
+    },
+    "Q683146": {
+      "name": "lexis/nexis",
+      "docs": 415
+    },
+    "Q38193": {
+      "name": "schopenhuaer",
+      "docs": 340
+    },
+    "Q5879": {
+      "name": "Von goethe",
+      "docs": 963
+    },
+    "Q162222": {
+      "name": "Federal Bank of Germany",
+      "docs": 246
+    },
+    "Q4583": {
+      "name": "Anee frank",
+      "docs": 313
+    },
+    "Q61078": {
+      "name": "Walter Bendix Sch\u00f6nflies Benjamin",
+      "docs": 240
+    },
+    "Q23106": {
+      "name": "Leics",
+      "docs": 447
+    },
+    "Q47994": {
+      "name": "east midlands region",
+      "docs": 286
+    },
+    "Q23098": {
+      "name": "p:derbys",
+      "docs": 621
+    },
+    "Q23090": {
+      "name": "Lincs",
+      "docs": 798
+    },
+    "Q23095": {
+      "name": "south yorkshire county",
+      "docs": 284
+    },
+    "Q41390": {
+      "name": "Kurt Friedrich G\u00f6del",
+      "docs": 311
+    },
+    "Q46747": {
+      "name": "sendai metropolitan area",
+      "docs": 209
+    },
+    "Q134672": {
+      "name": "Exeter",
+      "docs": 518
+    },
+    "Q30974": {
+      "name": "rouen",
+      "docs": 381
+    },
+    "Q60025": {
+      "name": "on violence",
+      "docs": 355
+    },
+    "Q48314": {
+      "name": "The Battle of Waterloo",
+      "docs": 515
+    },
+    "Q131981": {
+      "name": "George Augustus Hanover",
+      "docs": 242
+    },
+    "Q41819": {
+      "name": "Main Street (Kansas City, Missouri)/attribute",
+      "docs": 1287
+    },
+    "Q9047": {
+      "name": "Baron Gottfried Wilhelm Leibniz",
+      "docs": 537
+    },
+    "Q2978": {
+      "name": "castra regina",
+      "docs": 235
+    },
+    "Q8818": {
+      "name": "Valencia, Spain",
+      "docs": 652
+    },
+    "Q166": {
+      "name": "Black Sea basin",
+      "docs": 1714
+    },
+    "Q48278": {
+      "name": "Medellin, Antioquia",
+      "docs": 348
+    },
+    "Q916196": {
+      "name": "MetaFrame",
+      "docs": 426
+    },
+    "Q494624": {
+      "name": "Broward County",
+      "docs": 644
+    },
+    "Q43668": {
+      "name": "Louisville, Kentucky/Comments",
+      "docs": 1726
+    },
+    "Q8958": {
+      "name": "Johannes Gensfleisch zur Laden zum Gutenberg",
+      "docs": 274
+    },
+    "Q170072": {
+      "name": "republic of the seven united provinces",
+      "docs": 280
+    },
+    "Q5599": {
+      "name": "Pierre Paul Rubens",
+      "docs": 228
+    },
+    "Q5582": {
+      "name": "Fan-kao",
+      "docs": 891
+    },
+    "Q1247": {
+      "name": "caribean sea",
+      "docs": 559
+    },
+    "Q491540": {
+      "name": "sarasota (fl)",
+      "docs": 659
+    },
+    "Q70": {
+      "name": "Berne (Bern)",
+      "docs": 639
+    },
+    "Q1533": {
+      "name": "Carcas",
+      "docs": 544
+    },
+    "Q786": {
+      "name": "administrative divisions of the dominican republic",
+      "docs": 1983
+    },
+    "Q3826": {
+      "name": "\u0645\u0633\u0642\u0637",
+      "docs": 280
+    },
+    "Q5686": {
+      "name": "dickensian",
+      "docs": 2171
+    },
+    "Q49081": {
+      "name": "Christopher hitchens",
+      "docs": 271
+    },
+    "Q210059": {
+      "name": "neil richard mackinnon gaiman",
+      "docs": 615
+    },
+    "Q41185": {
+      "name": "un/locode:frcfr",
+      "docs": 252
+    },
+    "Q74881": {
+      "name": "Lu-Da",
+      "docs": 275
+    },
+    "Q229": {
+      "name": "greek cyprus",
+      "docs": 2554
+    },
+    "Q5324516": {
+      "name": "EToro",
+      "docs": 560
+    },
+    "Q1515": {
+      "name": "Rural Abidjan",
+      "docs": 200
+    },
+    "Q3718": {
+      "name": "un/locode:sndkr",
+      "docs": 388
+    },
+    "Q101625": {
+      "name": "marrakech-menara",
+      "docs": 398
+    },
+    "Q558112": {
+      "name": "black mirror",
+      "docs": 360
+    },
+    "Q951305": {
+      "name": "Police invasion of UCT campus",
+      "docs": 411
+    },
+    "Q9288": {
+      "name": "hebrew language/morphology",
+      "docs": 3579
+    },
+    "Q440774": {
+      "name": "Beauty iQ",
+      "docs": 216
+    },
+    "Q5401": {
+      "name": "Europe and Asia Border",
+      "docs": 1545
+    },
+    "Q161491": {
+      "name": "Reading, UK",
+      "docs": 429
+    },
+    "Q44892": {
+      "name": "Craft-werk",
+      "docs": 301
+    },
+    "Q692157": {
+      "name": "rentbureau",
+      "docs": 872
+    },
+    "Q76357": {
+      "name": "Habermas, Jurgen",
+      "docs": 211
+    },
+    "Q26793": {
+      "name": "Demographics of Bergen",
+      "docs": 455
+    },
+    "Q837164": {
+      "name": "Claremont Bridge",
+      "docs": 360
+    },
+    "Q57278": {
+      "name": "broadmeadow racecourse",
+      "docs": 334
+    },
+    "Q72778": {
+      "name": "\u592a\u539f\u5e02",
+      "docs": 210
+    },
+    "Q749": {
+      "name": "groningen, netherlands",
+      "docs": 267
+    },
+    "Q18716": {
+      "name": "Newcastle United F.C.",
+      "docs": 502
+    },
+    "Q182625": {
+      "name": "history of windsor, ontario",
+      "docs": 251
+    },
+    "Q44160": {
+      "name": "Toulon, France",
+      "docs": 222
+    },
+    "Q5887360": {
+      "name": "list of accolades received by guardians of the galaxy",
+      "docs": 599
+    },
+    "Q190679": {
+      "name": "Acrobat (comics)",
+      "docs": 1046
+    },
+    "Q234644": {
+      "name": "elizabeth chase \"lizzie\" olsen",
+      "docs": 201
+    },
+    "Q172678": {
+      "name": "samuel l. jackson",
+      "docs": 715
+    },
+    "Q367466": {
+      "name": "marvel films",
+      "docs": 924
+    },
+    "Q642878": {
+      "name": "Marvel Cinematic Universe",
+      "docs": 1701
+    },
+    "Q181900": {
+      "name": "excelsior!: the amazing life of stan lee",
+      "docs": 773
+    },
+    "Q59215": {
+      "name": "robert redford films",
+      "docs": 468
+    },
+    "Q34436": {
+      "name": "Scar.Jo",
+      "docs": 797
+    },
+    "Q515161": {
+      "name": "kevin feige",
+      "docs": 321
+    },
+    "Q178348": {
+      "name": "chris evans (actor)/comments",
+      "docs": 402
+    },
+    "Q2853003": {
+      "name": "Russo brothers",
+      "docs": 208
+    },
+    "Q182565": {
+      "name": "Fuket",
+      "docs": 256
+    },
+    "Q37660": {
+      "name": "bien dong",
+      "docs": 1139
+    },
+    "Q43684": {
+      "name": "Ho-Nan",
+      "docs": 526
+    },
+    "Q16963": {
+      "name": "Jiangsu province",
+      "docs": 616
+    },
+    "Q8733": {
+      "name": "empire of great qing of china",
+      "docs": 787
+    },
+    "Q45341": {
+      "name": "mer de cor\u00e9e",
+      "docs": 369
+    },
+    "Q46913": {
+      "name": "CN-SX",
+      "docs": 360
+    },
+    "Q41079": {
+      "name": "CN-NM",
+      "docs": 374
+    },
+    "Q21208": {
+      "name": "Chih-Li",
+      "docs": 454
+    },
+    "Q42392": {
+      "name": "Kan-Suh",
+      "docs": 327
+    },
+    "Q34800": {
+      "name": "government of xinjiang uyghur autonomous region",
+      "docs": 869
+    },
+    "Q28848": {
+      "name": "saint paul, minnesota/comments",
+      "docs": 1220
+    },
+    "Q23661": {
+      "name": "Wellington",
+      "docs": 1242
+    },
+    "Q35715": {
+      "name": "local government in south australia",
+      "docs": 2156
+    },
+    "Q184": {
+      "name": "belorusi",
+      "docs": 2129
+    },
+    "Q62879": {
+      "name": "god bless us everyone",
+      "docs": 328
+    },
+    "Q189": {
+      "name": "\u00edsland",
+      "docs": 3876
+    },
+    "Q3258": {
+      "name": "AU-ACT",
+      "docs": 589
+    },
+    "Q3235": {
+      "name": "AU-NT",
+      "docs": 775
+    },
+    "Q238": {
+      "name": "San Maroin",
+      "docs": 211
+    },
+    "Q403": {
+      "name": "srvija",
+      "docs": 2565
+    },
+    "Q228": {
+      "name": "Andorran Demographics",
+      "docs": 346
+    },
+    "Q5508997": {
+      "name": "Fapesp",
+      "docs": 208
+    },
+    "Q9200": {
+      "name": "Saint Paul (apostle)",
+      "docs": 1143
+    },
+    "Q835960": {
+      "name": "university of sao paulo",
+      "docs": 362
+    },
+    "Q7433389": {
+      "name": "SciELO - Scientific Electronic Library Online",
+      "docs": 382
+    },
+    "Q185221": {
+      "name": "The Hang Tuah State",
+      "docs": 282
+    },
+    "Q311440": {
+      "name": "Antonio Manuel de Oliveira Guterres",
+      "docs": 269
+    },
+    "Q2844": {
+      "name": "braziliavaros",
+      "docs": 410
+    },
+    "Q71": {
+      "name": "G\u00e9n\u00e8ve",
+      "docs": 3803
+    },
+    "Q1070": {
+      "name": "Ahmed-Aabad",
+      "docs": 998
+    },
+    "Q6441": {
+      "name": "M\u014dns P\u00e9ss\u016dlus",
+      "docs": 366
+    },
+    "Q158119": {
+      "name": "Ram Allah",
+      "docs": 230
+    },
+    "Q3870": {
+      "name": "Nairobi/Comments",
+      "docs": 1838
+    },
+    "Q25395": {
+      "name": "University Heights Charter School",
+      "docs": 1188
+    },
+    "Q34863": {
+      "name": "Oklahoma City (OK)",
+      "docs": 1425
+    },
+    "Q210047": {
+      "name": "brazilian petroleum corporation",
+      "docs": 206
+    },
+    "Q8613": {
+      "name": "rio de janeiro 2016",
+      "docs": 422
+    },
+    "Q754": {
+      "name": "Trinidad-Tobago",
+      "docs": 664
+    },
+    "Q1036": {
+      "name": "ISO 3166-1:UG",
+      "docs": 3604
+    },
+    "Q685": {
+      "name": "solomon islands/military",
+      "docs": 650
+    },
+    "Q1007": {
+      "name": "Guine\u2013Bissau",
+      "docs": 335
+    },
+    "Q750": {
+      "name": "boliva",
+      "docs": 2234
+    },
+    "Q1013": {
+      "name": "\ud83c\uddf1\ud83c\uddf8",
+      "docs": 496
+    },
+    "Q1005": {
+      "name": "Islamic Republic of the Gambia",
+      "docs": 736
+    },
+    "Q924": {
+      "name": "Tanzanie",
+      "docs": 3424
+    },
+    "Q691": {
+      "name": "pua pua new guniea",
+      "docs": 1458
+    },
+    "Q215": {
+      "name": "Emigration from Slovenia",
+      "docs": 2055
+    },
+    "Q224": {
+      "name": "hirvatistan",
+      "docs": 2742
+    },
+    "Q763": {
+      "name": "SKAN",
+      "docs": 256
+    },
+    "Q811": {
+      "name": "etymology of nicaragua",
+      "docs": 1815
+    },
+    "Q1037": {
+      "name": "Ruando",
+      "docs": 1805
+    },
+    "Q1020": {
+      "name": "malawian language",
+      "docs": 1217
+    },
+    "Q233": {
+      "name": "\ud83c\uddf2\ud83c\uddf9",
+      "docs": 2322
+    },
+    "Q774": {
+      "name": "ISO 3166-1:GT",
+      "docs": 2285
+    },
+    "Q954": {
+      "name": "Zimbabwean cultural practices",
+      "docs": 2734
+    },
+    "Q1044": {
+      "name": "sierra leon",
+      "docs": 1387
+    },
+    "Q971": {
+      "name": "Congo-B",
+      "docs": 380
+    },
+    "Q262": {
+      "name": "al jumhuriyah al jaza'iriyah ad dimuqratiyah ash shabiyah",
+      "docs": 2307
+    },
+    "Q912": {
+      "name": "Administrative divisions of Mali",
+      "docs": 1443
+    },
+    "Q657": {
+      "name": "tsh\u0101d",
+      "docs": 776
+    },
+    "Q398": {
+      "name": "al-ba\u1e25rayn",
+      "docs": 1615
+    },
+    "Q1008": {
+      "name": "Cote d'lvoire",
+      "docs": 1281
+    },
+    "Q1028": {
+      "name": "marocko",
+      "docs": 3991
+    },
+    "Q424": {
+      "name": "kh",
+      "docs": 2883
+    },
+    "Q846": {
+      "name": "Languages of Qatar",
+      "docs": 3055
+    },
+    "Q783": {
+      "name": "Name of Honduras",
+      "docs": 1637
+    },
+    "Q1029": {
+      "name": "mozambaquie",
+      "docs": 1665
+    },
+    "Q766": {
+      "name": "jamaca",
+      "docs": 3138
+    },
+    "Q800": {
+      "name": "Costa Rica",
+      "docs": 2765
+    },
+    "Q974": {
+      "name": "R\u00e9publique d\u00e9mocratique du Congo",
+      "docs": 1967
+    },
+    "Q711": {
+      "name": "mongolia (country)",
+      "docs": 1734
+    },
+    "Q769": {
+      "name": "Tourism in Grenada",
+      "docs": 422
+    },
+    "Q1025": {
+      "name": "\u0645\u0648\u0631\u064a\u062a\u0627\u0646\u064a\u0627",
+      "docs": 587
+    },
+    "Q1019": {
+      "name": "repoblikan'i madagasikara",
+      "docs": 2001
+    },
+    "Q1011": {
+      "name": "Republic of Cabo Verde",
+      "docs": 546
+    },
+    "Q804": {
+      "name": "sport in panama",
+      "docs": 2589
+    },
+    "Q817": {
+      "name": "kuwet",
+      "docs": 2480
+    },
+    "Q191": {
+      "name": "republic of estonia",
+      "docs": 2437
+    },
+    "Q1027": {
+      "name": "island of mauritius",
+      "docs": 1056
+    },
+    "Q117": {
+      "name": "State of Ghana",
+      "docs": 3946
+    },
+    "Q916": {
+      "name": "\ud83c\udde6\ud83c\uddf4",
+      "docs": 1537
+    },
+    "Q929": {
+      "name": "culture of the central african republic",
+      "docs": 519
+    },
+    "Q399": {
+      "name": "Hayastani Hanrapetut\u2019yun",
+      "docs": 1029
+    },
+    "Q836": {
+      "name": "pyidaunzu thanm\u0103da my\u0103ma nainngandaw",
+      "docs": 3569
+    },
+    "Q211": {
+      "name": "letland",
+      "docs": 1899
+    },
+    "Q244": {
+      "name": "laws of barbados",
+      "docs": 1162
+    },
+    "Q214": {
+      "name": "Slovak republic",
+      "docs": 2242
+    },
+    "Q730": {
+      "name": "Dutch Guiana",
+      "docs": 583
+    },
+    "Q781": {
+      "name": "antigua & barbuda",
+      "docs": 221
+    },
+    "Q222": {
+      "name": "Albania",
+      "docs": 1182
+    },
+    "Q948": {
+      "name": "Name of Tunisia",
+      "docs": 1922
+    },
+    "Q1032": {
+      "name": "the niger",
+      "docs": 875
+    },
+    "Q813": {
+      "name": "kyrgysztan",
+      "docs": 838
+    },
+    "Q1009": {
+      "name": "art of cameroon",
+      "docs": 1460
+    },
+    "Q963": {
+      "name": "environmental issues in botswana",
+      "docs": 1247
+    },
+    "Q760": {
+      "name": "Bannzil Kw\u00e9y\u00f2l",
+      "docs": 429
+    },
+    "Q921": {
+      "name": "nation of brunei",
+      "docs": 746
+    },
+    "Q1000": {
+      "name": "the gabonese republic",
+      "docs": 631
+    },
+    "Q784": {
+      "name": "Dominica",
+      "docs": 336
+    },
+    "Q734": {
+      "name": "\ud83c\uddec\ud83c\uddfe",
+      "docs": 867
+    },
+    "Q826": {
+      "name": "maldive",
+      "docs": 857
+    },
+    "Q1030": {
+      "name": "namibia",
+      "docs": 1442
+    },
+    "Q236": {
+      "name": "Montonegro",
+      "docs": 822
+    },
+    "Q953": {
+      "name": "Culture of Zambia",
+      "docs": 1854
+    },
+    "Q686": {
+      "name": "ripablik blong vanuatu",
+      "docs": 511
+    },
+    "Q790": {
+      "name": "Haiti/Selected article/2007",
+      "docs": 2516
+    },
+    "Q962": {
+      "name": "benin republic",
+      "docs": 740
+    },
+    "Q217": {
+      "name": "moldowa",
+      "docs": 902
+    },
+    "Q842": {
+      "name": "\u0633\u0644\u0637\u0646\u0629 \u0639\u064f\u0645\u0627\u0646",
+      "docs": 1508
+    },
+    "Q1050": {
+      "name": "Swaziland",
+      "docs": 486
+    },
+    "Q736": {
+      "name": "republic of ecuador",
+      "docs": 2834
+    },
+    "Q1006": {
+      "name": "Guin\u00e9e",
+      "docs": 806
+    },
+    "Q967": {
+      "name": "Burundians",
+      "docs": 656
+    },
+    "Q1041": {
+      "name": "indigenous cultures, kingdoms and ethnic groups of senegal",
+      "docs": 1679
+    },
+    "Q977": {
+      "name": "\u062c\u064a\u0628\u0648\u062a\u064a",
+      "docs": 522
+    },
+    "Q837": {
+      "name": "iso 3166-1:np",
+      "docs": 3507
+    },
+    "Q77": {
+      "name": "Uruguay (country)",
+      "docs": 1691
+    },
+    "Q242": {
+      "name": "belize",
+      "docs": 944
+    },
+    "Q810": {
+      "name": "Name of Jordan",
+      "docs": 2681
+    },
+    "Q733": {
+      "name": "name of paraguay",
+      "docs": 1253
+    },
+    "Q757": {
+      "name": "St Vincent & the Grenadines",
+      "docs": 263
+    },
+    "Q792": {
+      "name": "EL Salvador",
+      "docs": 1453
+    },
+    "Q945": {
+      "name": "\ud83c\uddf9\ud83c\uddec",
+      "docs": 514
+    },
+    "Q712": {
+      "name": "fiji/",
+      "docs": 1199
+    },
+    "Q965": {
+      "name": "Burkina Fatso",
+      "docs": 913
+    },
+    "Q134895": {
+      "name": "Bardem, Javier",
+      "docs": 219
+    },
+    "Q186941": {
+      "name": "columbia pictures",
+      "docs": 753
+    },
+    "Q179200": {
+      "name": "metro-goldwyn-mayer, inc.",
+      "docs": 1439
+    },
+    "Q28054": {
+      "name": "dame judi dench",
+      "docs": 327
+    },
+    "Q28493": {
+      "name": "rafe fines",
+      "docs": 314
+    },
+    "Q219400": {
+      "name": "United Artists Classics",
+      "docs": 327
+    },
+    "Q4547": {
+      "name": "Daniel Wroughton Craig",
+      "docs": 505
+    },
+    "Q34812": {
+      "name": "Annunciation Style dating",
+      "docs": 543
+    },
+    "Q1045": {
+      "name": "As-Sumal",
+      "docs": 2035
+    },
+    "Q184425": {
+      "name": "Asia-Pacific War",
+      "docs": 353
+    },
+    "Q34660": {
+      "name": "jkrowling",
+      "docs": 1472
+    },
+    "Q38234": {
+      "name": "History of Nagasaki",
+      "docs": 923
+    },
+    "Q1744": {
+      "name": "queen of controversy",
+      "docs": 1853
+    },
+    "Q2981": {
+      "name": "Cathedral Notre Dame de Paris",
+      "docs": 335
+    },
+    "Q9268": {
+      "name": "judaism",
+      "docs": 2248
+    },
+    "Q132410": {
+      "name": "Mpumalanga province",
+      "docs": 214
+    },
+    "Q134907": {
+      "name": "limpopo",
+      "docs": 237
+    },
+    "Q14196": {
+      "name": "africaans",
+      "docs": 554
+    },
+    "Q130840": {
+      "name": "Kapa Bohlabela",
+      "docs": 372
+    },
+    "Q2865": {
+      "name": "kassel",
+      "docs": 223
+    },
+    "Q152171": {
+      "name": "Rheinische Friedrich-Wilhelms-Universitat",
+      "docs": 271
+    },
+    "Q327634": {
+      "name": "t-mobile international",
+      "docs": 484
+    },
+    "Q707283": {
+      "name": "german research association",
+      "docs": 404
+    },
+    "Q154797": {
+      "name": "German Parliament",
+      "docs": 282
+    },
+    "Q10686": {
+      "name": "capital of northern ireland",
+      "docs": 1661
+    },
+    "Q489815": {
+      "name": "DHL Parcel Germany",
+      "docs": 1100
+    },
+    "Q7568": {
+      "name": "djogjakarta",
+      "docs": 303
+    },
+    "Q2494": {
+      "name": "joseph raztinger",
+      "docs": 454
+    },
+    "Q255": {
+      "name": "Ludwing van Beethoven",
+      "docs": 2245
+    },
+    "Q9358": {
+      "name": "friedrick nietzsche",
+      "docs": 1564
+    },
+    "Q567": {
+      "name": "Angela Merkl",
+      "docs": 1100
+    },
+    "Q492234": {
+      "name": "german federal ministry of education and research",
+      "docs": 216
+    },
+    "Q153770": {
+      "name": "deutsche welle radio und tv international",
+      "docs": 223
+    },
+    "Q9396": {
+      "name": "dtag",
+      "docs": 324
+    },
+    "Q1208": {
+      "name": "kur-brandenburg",
+      "docs": 262
+    },
+    "Q82595": {
+      "name": "fussball bundesliga",
+      "docs": 581
+    },
+    "Q40966": {
+      "name": "Opel AG",
+      "docs": 461
+    },
+    "Q164038": {
+      "name": "josep guardiola i sala",
+      "docs": 351
+    },
+    "Q3895": {
+      "name": "Jos\u00e9 + 10",
+      "docs": 1341
+    },
+    "Q677037": {
+      "name": "Telangana songs",
+      "docs": 703
+    },
+    "Q1445": {
+      "name": "tamilnadu culture",
+      "docs": 1941
+    },
+    "Q542146": {
+      "name": "peninsular india",
+      "docs": 1498
+    },
+    "Q1171": {
+      "name": "Goah",
+      "docs": 1123
+    },
+    "Q1186": {
+      "name": "k\u0113ra\u1e37a",
+      "docs": 2105
+    },
+    "Q1159": {
+      "name": "major cities of andhra pradesh",
+      "docs": 1165
+    },
+    "Q4527": {
+      "name": "western ghats/comments",
+      "docs": 283
+    },
+    "Q1191": {
+      "name": "Districts of Maharashtra",
+      "docs": 2326
+    },
+    "Q37151": {
+      "name": "Sun Tze",
+      "docs": 370
+    },
+    "Q7355": {
+      "name": "Huanhe",
+      "docs": 429
+    },
+    "Q1142": {
+      "name": "Alsacian",
+      "docs": 646
+    },
+    "Q4204": {
+      "name": "schwartzwald",
+      "docs": 250
+    },
+    "Q1653": {
+      "name": "danube river",
+      "docs": 946
+    },
+    "Q127513": {
+      "name": "jp-14",
+      "docs": 217
+    },
+    "Q41866": {
+      "name": "Petrus Sabbatius",
+      "docs": 378
+    },
+    "Q1427": {
+      "name": "publius aelius hadrianus buccellanus",
+      "docs": 326
+    },
+    "Q8778": {
+      "name": "Galenus",
+      "docs": 374
+    },
+    "Q1398": {
+      "name": "P. Vergili Maronis.",
+      "docs": 784
+    },
+    "Q82778": {
+      "name": "... Plinius Secundus",
+      "docs": 779
+    },
+    "Q44248": {
+      "name": "di stridone, saint girolamo",
+      "docs": 288
+    },
+    "Q23522": {
+      "name": "demographics of the balkans",
+      "docs": 2476
+    },
+    "Q7198": {
+      "name": "ovid",
+      "docs": 556
+    },
+    "Q2039": {
+      "name": "Livy",
+      "docs": 348
+    },
+    "Q17167": {
+      "name": "Res Publica Romana",
+      "docs": 523
+    },
+    "Q5684": {
+      "name": "Babylon, Iraq",
+      "docs": 755
+    },
+    "Q185103": {
+      "name": "Province of Britain",
+      "docs": 223
+    },
+    "Q8413": {
+      "name": "Constantine I, Roman Emperor",
+      "docs": 479
+    },
+    "Q1405": {
+      "name": "Gaius Julius Caesar Augustus",
+      "docs": 943
+    },
+    "Q41523": {
+      "name": "ploutarchos",
+      "docs": 617
+    },
+    "Q134461": {
+      "name": "yosef ben matityahu",
+      "docs": 265
+    },
+    "Q2161": {
+      "name": "Tacitus Cornelius",
+      "docs": 490
+    },
+    "Q48438": {
+      "name": "saint george",
+      "docs": 313
+    },
+    "Q43107": {
+      "name": "Diocletian",
+      "docs": 209
+    },
+    "Q8018": {
+      "name": "augustinian theology",
+      "docs": 900
+    },
+    "Q42834": {
+      "name": "Partition of the Roman Empire",
+      "docs": 308
+    },
+    "Q2054": {
+      "name": "Lucio Anneo Seneca",
+      "docs": 381
+    },
+    "Q1747689": {
+      "name": "Ancient rome",
+      "docs": 345
+    },
+    "Q1413": {
+      "name": "marcus salvius otho nero caesar augustus",
+      "docs": 529
+    },
+    "Q1425": {
+      "name": "Ulpius Marcus, imperatore romano Traianus",
+      "docs": 245
+    },
+    "Q10133": {
+      "name": "sueton",
+      "docs": 214
+    },
+    "Q34943": {
+      "name": "Ptolomeo",
+      "docs": 407
+    },
+    "Q7209": {
+      "name": "List of Empresses of the Han Dynasty",
+      "docs": 663
+    },
+    "Q1430": {
+      "name": "marcus aurelius verus",
+      "docs": 430
+    },
+    "Q1273": {
+      "name": "Tuscan coast",
+      "docs": 1498
+    },
+    "Q12418": {
+      "name": "Monaliza",
+      "docs": 531
+    },
+    "Q1399": {
+      "name": "Nikeluo Majiyaweili",
+      "docs": 628
+    },
+    "Q37103": {
+      "name": "Florence nightingale",
+      "docs": 269
+    },
+    "Q762": {
+      "name": "vinci leonardo da",
+      "docs": 1756
+    },
+    "Q307": {
+      "name": "Galileo Galilaei",
+      "docs": 1292
+    },
+    "Q1067": {
+      "name": "dantean",
+      "docs": 1162
+    },
+    "Q18383": {
+      "name": "Providence, ri",
+      "docs": 1204
+    },
+    "Q41876": {
+      "name": "Saint Remi Basilica",
+      "docs": 318
+    },
+    "Q178516": {
+      "name": "GUCCI BAG",
+      "docs": 733
+    },
+    "Q189330": {
+      "name": "batman 7",
+      "docs": 499
+    },
+    "Q2003": {
+      "name": "newfoundland and labrador, canada",
+      "docs": 492
+    },
+    "Q58586": {
+      "name": "Edmund Huesserl",
+      "docs": 215
+    },
+    "Q9570": {
+      "name": "Amitabh Harivansh Bachchan",
+      "docs": 466
+    },
+    "Q103767": {
+      "name": "Charlie Parker Residence",
+      "docs": 347
+    },
+    "Q311135": {
+      "name": "Rovian",
+      "docs": 229
+    },
+    "Q9215": {
+      "name": "freuds",
+      "docs": 2946
+    },
+    "Q190386": {
+      "name": "rachel anne mcadams",
+      "docs": 206
+    },
+    "Q44414": {
+      "name": "randolph severn parker iii",
+      "docs": 239
+    },
+    "Q51566": {
+      "name": "shelton jackson lee",
+      "docs": 554
+    },
+    "Q483379": {
+      "name": "the girl inside",
+      "docs": 274
+    },
+    "Q44221": {
+      "name": "Sean Justin Penn",
+      "docs": 386
+    },
+    "Q109612": {
+      "name": "thelonious sphere monk",
+      "docs": 270
+    },
+    "Q9130": {
+      "name": "Erwin Rudolf Josef Alexander Schroedinger",
+      "docs": 446
+    },
+    "Q103784": {
+      "name": "don sutherland",
+      "docs": 231
+    },
+    "Q6529929": {
+      "name": "Les Roberts (epidemiologist)",
+      "docs": 216
+    },
+    "Q105875": {
+      "name": "Herbert Jeffrey Hancock",
+      "docs": 260
+    },
+    "Q189489": {
+      "name": "Zen data",
+      "docs": 244
+    },
+    "Q9458": {
+      "name": "the prophet muhammad",
+      "docs": 2146
+    },
+    "Q1512": {
+      "name": "robert lewis balfour stevenson",
+      "docs": 411
+    },
+    "Q294931": {
+      "name": "william randolph herst",
+      "docs": 202
+    },
+    "Q223766": {
+      "name": "P.T. Barnu",
+      "docs": 242
+    },
+    "Q188426": {
+      "name": "Roy orbison",
+      "docs": 210
+    },
+    "Q38392": {
+      "name": "faulkner william",
+      "docs": 519
+    },
+    "Q152316": {
+      "name": "henry charles albert david mountbatten-windsor",
+      "docs": 1031
+    },
+    "Q165518": {
+      "name": "Ewen MacGregor",
+      "docs": 366
+    },
+    "Q201795": {
+      "name": "ben bernanke",
+      "docs": 1202
+    },
+    "Q298388": {
+      "name": "noel pierce coward",
+      "docs": 224
+    },
+    "Q71206": {
+      "name": "Arthur Farnsworth (Bette Davis' husband)",
+      "docs": 302
+    },
+    "Q160432": {
+      "name": "Jude Law filmography",
+      "docs": 361
+    },
+    "Q3925": {
+      "name": "grace, princess of monaco",
+      "docs": 220
+    },
+    "Q165911": {
+      "name": "Usher Terry Raymond IV",
+      "docs": 471
+    },
+    "Q34981": {
+      "name": "isacc asimov",
+      "docs": 784
+    },
+    "Q315271": {
+      "name": "jason momoa",
+      "docs": 249
+    },
+    "Q173637": {
+      "name": "ice cube",
+      "docs": 398
+    },
+    "Q15994438": {
+      "name": "E. J. Field",
+      "docs": 252
+    },
+    "Q485508": {
+      "name": "Chuck Manson",
+      "docs": 360
+    },
+    "Q6527": {
+      "name": "rousseauean",
+      "docs": 682
+    },
+    "Q41749": {
+      "name": "goebells",
+      "docs": 489
+    },
+    "Q44380": {
+      "name": "camerondiaz",
+      "docs": 337
+    },
+    "Q4631": {
+      "name": "Mohamed Morsi",
+      "docs": 246
+    },
+    "Q1376074": {
+      "name": "Geoff Johns",
+      "docs": 236
+    },
+    "Q36184": {
+      "name": "Stoker, Bram",
+      "docs": 435
+    },
+    "Q11813": {
+      "name": "Father of the Constitution",
+      "docs": 707
+    },
+    "Q207515": {
+      "name": "p g woodhouse",
+      "docs": 214
+    },
+    "Q180861": {
+      "name": "roger watters",
+      "docs": 202
+    },
+    "Q34836": {
+      "name": "ulyssses grant",
+      "docs": 822
+    },
+    "Q348577": {
+      "name": "Tony abbott",
+      "docs": 264
+    },
+    "Q178166": {
+      "name": "Mark Sinclair Vincent",
+      "docs": 486
+    },
+    "Q51511": {
+      "name": "George romero",
+      "docs": 351
+    },
+    "Q9682": {
+      "name": "Elizabeth II of Guyana",
+      "docs": 1734
+    },
+    "Q131433": {
+      "name": "shania twain oc",
+      "docs": 206
+    },
+    "Q4749380": {
+      "name": "amy schumer",
+      "docs": 202
+    },
+    "Q162005": {
+      "name": "Paul Gardner Allen",
+      "docs": 297
+    },
+    "Q11256": {
+      "name": "Order of Fidelity to the People",
+      "docs": 925
+    },
+    "Q1292480": {
+      "name": "edward harrison taylor",
+      "docs": 250
+    },
+    "Q6691": {
+      "name": "homer/comments",
+      "docs": 1824
+    },
+    "Q6285513": {
+      "name": "no-grain diet",
+      "docs": 364
+    },
+    "Q42544": {
+      "name": "st. thomas moore",
+      "docs": 314
+    },
+    "Q155079": {
+      "name": "seventh studio album (missy elliott album)",
+      "docs": 259
+    },
+    "Q7721": {
+      "name": "empereur des fran\u00e7ais napol\u00e9on iii",
+      "docs": 349
+    },
+    "Q25132": {
+      "name": "p.t. anderson",
+      "docs": 244
+    },
+    "Q2632": {
+      "name": "Ringo Star",
+      "docs": 549
+    },
+    "Q194045": {
+      "name": "the demon of screamin'",
+      "docs": 223
+    },
+    "Q2643": {
+      "name": "the quiet beatle",
+      "docs": 757
+    },
+    "Q28614": {
+      "name": "Gari Weinstein",
+      "docs": 397
+    },
+    "Q29545": {
+      "name": "Kevin Wayne Durant",
+      "docs": 449
+    },
+    "Q182655": {
+      "name": "roderick david stewart",
+      "docs": 314
+    },
+    "Q486359": {
+      "name": "emmanuel dapigran pacquiao",
+      "docs": 230
+    },
+    "Q37349": {
+      "name": "Dalai lama",
+      "docs": 414
+    },
+    "Q5588": {
+      "name": "Frieda Kahlo",
+      "docs": 211
+    },
+    "Q205721": {
+      "name": "joanie mitchell",
+      "docs": 485
+    },
+    "Q34529": {
+      "name": "Lugosi Bela",
+      "docs": 241
+    },
+    "Q532423": {
+      "name": "robert allen \"bob\" iger",
+      "docs": 262
+    },
+    "Q310300": {
+      "name": "James Taylor",
+      "docs": 268
+    },
+    "Q160219": {
+      "name": "stephni meyer",
+      "docs": 225
+    },
+    "Q9673": {
+      "name": "lewis hamilton",
+      "docs": 351
+    },
+    "Q44473": {
+      "name": "orenthal",
+      "docs": 520
+    },
+    "Q188137": {
+      "name": "jeffrey jacob \"j.j.\" abrams",
+      "docs": 688
+    },
+    "Q215359": {
+      "name": "dean martin",
+      "docs": 317
+    },
+    "Q3296150": {
+      "name": "Mary Buckland",
+      "docs": 203
+    },
+    "Q57282": {
+      "name": "Presidency of Jacob Zuma",
+      "docs": 223
+    },
+    "Q11930": {
+      "name": "Kevin M. Costner",
+      "docs": 482
+    },
+    "Q9545": {
+      "name": "This is Paul/Books/Tony Blair",
+      "docs": 1104
+    },
+    "Q13605596": {
+      "name": "travis $cott",
+      "docs": 337
+    },
+    "Q211029": {
+      "name": "Edward O. Wilson",
+      "docs": 383
+    },
+    "Q635": {
+      "name": "legacy of cleopatra",
+      "docs": 490
+    },
+    "Q158957": {
+      "name": "Young and Free (Priyanka Chopra song)",
+      "docs": 300
+    },
+    "Q23844": {
+      "name": "Max (pig)",
+      "docs": 1147
+    },
+    "Q213854": {
+      "name": "Cheeku",
+      "docs": 393
+    },
+    "Q127998": {
+      "name": "Mahmoud Abbas",
+      "docs": 242
+    },
+    "Q179109": {
+      "name": "Readerly and Writerly",
+      "docs": 242
+    },
+    "Q44306": {
+      "name": "Samuel Rushdi",
+      "docs": 296
+    },
+    "Q181484": {
+      "name": "Black and Blue (Sia song)",
+      "docs": 201
+    },
+    "Q170587": {
+      "name": "Tommy Lee Jones (actor)",
+      "docs": 330
+    },
+    "Q10261": {
+      "name": "pythagoras from samos",
+      "docs": 430
+    },
+    "Q103949": {
+      "name": "Buster Keeton",
+      "docs": 285
+    },
+    "Q55422": {
+      "name": "David cronenberg",
+      "docs": 393
+    },
+    "Q189526": {
+      "name": "brian russell de palma",
+      "docs": 235
+    },
+    "Q3335": {
+      "name": "eric a. blair",
+      "docs": 1466
+    },
+    "Q15079": {
+      "name": "Louie CK",
+      "docs": 250
+    },
+    "Q71243": {
+      "name": "Clarke Gabel",
+      "docs": 276
+    },
+    "Q311655": {
+      "name": "Tom Petty",
+      "docs": 441
+    },
+    "Q216936": {
+      "name": "p diddy",
+      "docs": 652
+    },
+    "Q12382": {
+      "name": "miyamoto sigeru",
+      "docs": 348
+    },
+    "Q686301": {
+      "name": "i don't want to do wrong!",
+      "docs": 310
+    },
+    "Q165524": {
+      "name": "Tobey Macguire",
+      "docs": 276
+    },
+    "Q186304": {
+      "name": "kimmie",
+      "docs": 1163
+    },
+    "Q3183312": {
+      "name": "Campbell",
+      "docs": 345
+    },
+    "Q177311": {
+      "name": "Joseph-Gordon Levitt",
+      "docs": 302
+    },
+    "Q5105": {
+      "name": "dion, c\u00e9line",
+      "docs": 448
+    },
+    "Q7241": {
+      "name": "kabiguru",
+      "docs": 316
+    },
+    "Q102870": {
+      "name": "araminta harriet ross",
+      "docs": 244
+    },
+    "Q16296": {
+      "name": "stewart, patrick",
+      "docs": 382
+    },
+    "Q181529": {
+      "name": "Herbert A. Simon",
+      "docs": 262
+    },
+    "Q79972": {
+      "name": "james vi, king of scots",
+      "docs": 809
+    },
+    "Q816459": {
+      "name": "benjamin carson",
+      "docs": 316
+    },
+    "Q7294": {
+      "name": "Brahms, Johannes",
+      "docs": 673
+    },
+    "Q100948": {
+      "name": "Rachel carson",
+      "docs": 236
+    },
+    "Q105221": {
+      "name": "fred garvin",
+      "docs": 241
+    },
+    "Q764789": {
+      "name": "dinosaurs of the air",
+      "docs": 205
+    },
+    "Q7346": {
+      "name": "st. john coltrane",
+      "docs": 517
+    },
+    "Q106175": {
+      "name": "John qsack",
+      "docs": 277
+    },
+    "Q17515": {
+      "name": "Maradona, Diego",
+      "docs": 232
+    },
+    "Q213430": {
+      "name": "larry zeiger",
+      "docs": 247
+    },
+    "Q80739": {
+      "name": "Chuck Heston",
+      "docs": 305
+    },
+    "Q48305": {
+      "name": "Euripedes",
+      "docs": 311
+    },
+    "Q298685": {
+      "name": "theo lesieg",
+      "docs": 747
+    },
+    "Q463557": {
+      "name": "senator paul",
+      "docs": 369
+    },
+    "Q5006950": {
+      "name": "CW Jensen",
+      "docs": 324
+    },
+    "Q6107": {
+      "name": "Tupac",
+      "docs": 777
+    },
+    "Q4736872": {
+      "name": "Alton Crawford Walter Brown",
+      "docs": 227
+    },
+    "Q134798": {
+      "name": "murakami haruki",
+      "docs": 200
+    },
+    "Q338389": {
+      "name": "can't we all just get along",
+      "docs": 226
+    },
+    "Q361567": {
+      "name": "mohammadu buhari",
+      "docs": 395
+    },
+    "Q15615": {
+      "name": "Dwayne carter",
+      "docs": 635
+    },
+    "Q186327": {
+      "name": "manson, marilyn",
+      "docs": 334
+    },
+    "Q13424289": {
+      "name": "edward snowden (whistleblower)",
+      "docs": 899
+    },
+    "Q743162": {
+      "name": "tucker swanson mcnear carlson",
+      "docs": 211
+    },
+    "Q263725": {
+      "name": "janet yellen",
+      "docs": 927
+    },
+    "Q25310": {
+      "name": "Robert Francis Kennedy",
+      "docs": 449
+    },
+    "Q23547": {
+      "name": "Brian Cranston",
+      "docs": 357
+    },
+    "Q483507": {
+      "name": "kellegend",
+      "docs": 429
+    },
+    "Q483325": {
+      "name": "Ellen Degenerous",
+      "docs": 474
+    },
+    "Q19155": {
+      "name": "Henry Fonda",
+      "docs": 231
+    }
+  }
+}

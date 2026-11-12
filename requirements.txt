@@ -1,19 +1,11 @@
-# PyTorch
 torch
-torchvision
-
-# Scientific Computing & Graph Algorithms
-numpy
-scipy
-networkx
-
-# Data & Hugging Face
 requests
 huggingface_hub
 zstandard
 tqdm
+pymetis
 
-# ReFinED Entity Linking & AWS/Cache dependencies
+# ReFinED
 transformers<=4.36.2
 tokenizers==0.15.2
 boto3
