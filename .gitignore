@@ -2,11 +2,14 @@
 wikidata5M/
 backup/
 *.jsonl
-!pt1_entity_mentions.jsonl
 .venv/
 __pycache__/
 *.pyc
 *.sbatch
 outputs/
 .venv-pretrain/
-tests/
+.venv-sft/
+.pytest_cache/
+wandb/
+checkpoints/
+trainer_output/

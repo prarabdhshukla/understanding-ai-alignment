@@ -5,3 +5,4 @@ datasets>=4.4.1,<5
 accelerate>=1.2,<2
 sentencepiece>=0.2
 protobuf>=4
+zstandard>=0.22

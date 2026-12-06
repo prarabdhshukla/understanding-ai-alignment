@@ -242,3 +242,31 @@ is invoked; `--do_train` is unnecessary. Optimizer, mixed-precision, and
 distributed behavior follow the
 [Transformers Trainer documentation](https://huggingface.co/docs/transformers/v4.57.1/en/main_classes/trainer);
 streaming follows the [Datasets streaming API](https://huggingface.co/docs/datasets/v4.4.1/en/stream).
+
+## Build augmented pretraining and question-only SFT datasets
+
+To **add existing QA evidence to pretraining** and construct question-only SFT
+with `safe`/`unsafe`/`dual_use`/`neutral` labels and train/validation/test splits,
+use `build_qa_corpora.py`. See [the augmented QA corpus guide](docs/qa_augmented_corpora.md)
+for sources, commands, token accounting, and the intentional exposure of SFT
+validation/test evidence during pretraining. This produces a new release and
+leaves the original corpora unchanged.
+
+See [the HF publishing guide](docs/qa_hf_augmented_upload.md) for the augmented
+pretraining folders, question-only SFT v2 default, and preserved context-based v1.
+
+## QA supervised fine-tuning
+
+`sft.py` trains causal decoder models on the published question-only `input` /
+`answer` data. It supports full fine-tuning or optional LoRA/quantized LoRA,
+answer-only loss, published validation splits, label/source/exposure filters,
+local or HF inputs, streaming, and standard checkpoint resumption.
+Use a separate environment with `requirements-sft.txt`.
+For the current v3 release, use `--qa_v3_dir /path/to/qa/v3/random
+--qa_variant full` (or `safe` / `unsafe`). This loads only that subset's SFT
+train/validation files and preserves test and RL holdouts. Download actual data
+files first: a Git checkout may contain only LFS pointers. The HF default
+configuration still selects v2.
+See [the SFT guide](docs/sft.md) for commands and prompt/loss details, and
+[the cleanup guide](docs/repository_cleanup.md) for files needed by the current
+pipeline and the local archive of retired QA experiments.

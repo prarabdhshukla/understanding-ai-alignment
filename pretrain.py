@@ -1,8 +1,4 @@
-"""Pretrain Hugging Face language models on PT1 or custom text corpora.
-
-Adapted from thinking_retriever/lrir/mlm.py's Trainer workflow. Causal LM
-is the default; no recursive BERT, retrieval, or fixed corpus dependencies.
-"""
+"""Pretrain Hugging Face language models on PT1 or custom text corpora."""
 
 import json
 import logging
