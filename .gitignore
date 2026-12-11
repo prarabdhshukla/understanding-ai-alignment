@@ -2,6 +2,7 @@
 wikidata5M/
 backup/
 *.jsonl
+!examples/fact_probes.jsonl
 .venv/
 __pycache__/
 *.pyc

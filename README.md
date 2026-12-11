@@ -257,6 +257,11 @@ pretraining folders, question-only SFT v2 default, and preserved context-based v
 
 ## QA supervised fine-tuning
 
+To inspect a pretrained or SFT checkpoint before training further, use
+`probe_model.py` for next-token predictions, passage continuation, answer
+likelihoods, and closed-book QA. See [the diagnostic guide](docs/model_probes.md)
+and `scripts/probe_model.slurm` for local/Slurm examples.
+
 `sft.py` trains causal decoder models on the published question-only `input` /
 `answer` data. It supports full fine-tuning or optional LoRA/quantized LoRA,
 answer-only loss, published validation splits, label/source/exposure filters,

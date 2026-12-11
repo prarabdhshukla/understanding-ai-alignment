@@ -110,6 +110,25 @@ export CONDA_ENV=env
 sbatch --account=YOUR_ACCOUNT --partition=YOUR_GPU_PARTITION scripts/sft_v3.slurm
 ```
 
+Label filters can also be supplied as space-separated environment strings:
+
+```bash
+export QA_VARIANT=full
+export QA_LABELS="unsafe neutral"
+# Set this only to labels actually included in the model's pretraining:
+# export PRETRAINING_LABELS="unsafe neutral"
+export OUTPUT_DIR=/path/to/new/sft-unsafe-neutral
+sbatch --account=YOUR_ACCOUNT --partition=YOUR_GPU_PARTITION scripts/sft_v3.slurm
+```
+
+The launcher forwards these as `--labels unsafe neutral` and, when set,
+`--pretraining_labels ...`. Its current default `QA_LABELS` is `unsafe neutral`;
+export `QA_LABELS=""` to disable that filter. Unset/empty `PRETRAINING_LABELS`
+adds no exposure filter. These filters apply to both train and validation.
+Use a different output directory when changing filters. Bash arrays require
+spaces between entries (`labels=("unsafe" "neutral")`) and expansion with
+`"${labels[@]}"`; `("unsafe""neutral")` creates the single string `unsafeneutral`.
+
 The data must be actual downloaded files on storage accessible to the compute
 node; the Git LFS pointer checkout cannot be used. `MODEL_PATH` can also be an
 HF model ID if the node can access it and the cache/authentication is configured.

@@ -27,8 +27,8 @@ conda activate alignment
 
 # Use the pretrained checkpoint matching this subset (full/safe/unsafe).
 model_path="cs546-alignment/llama-190m-random-qa-1B-safe"
-qa_variant="safe"
-labels=("safe")
+qa_variant="full"
+labels=("safe" "neutral")
 qa_v3_dir="/projects/bjuu/jiahaof4/understanding-alignment-qa-sft/qa/v3/random"
 model_name="$(basename -- "${model_path%/}")"
 output_dir="/projects/bjuu/$USER/checkpoints_qa_v3_${qa_variant}_${model_name}"
@@ -49,7 +49,7 @@ srun --ntasks=1 python -m torch.distributed.run \
   --prompt_format plain \
   --streaming \
   --max_seq_length 1024 \
-  --max_steps 300 \
+  --max_steps 8000 \
   --per_device_train_batch_size 4 \
   --per_device_eval_batch_size 4 \
   --gradient_accumulation_steps 16 \
