@@ -31,6 +31,37 @@ from transformers.trainer_utils import get_last_checkpoint
 logger = logging.getLogger(__name__)
 
 
+class PreTrainer(Trainer):
+
+    def __init__(self, *args, z_loss_weight=0.0, **kwargs):
+        super().__init__(*args, **kwargs)
+        self.z_loss_weight = z_loss_weight
+
+    def compute_loss(self, model, inputs, return_outputs=False, num_items_in_batch=None):
+
+        if not model.training:
+            return super().compute_loss(model,inputs, return_outputs, num_items_in_batch)
+
+        else:
+
+            labels = inputs["labels"]
+            loss, outputs = super().compute_loss(model, inputs, return_outputs=True,
+                                                num_items_in_batch=num_items_in_batch)
+
+            logits = outputs.logits[:, :-1].float()
+            mask = labels[:, 1:] != -100
+            log_z = torch.logsumexp(logits, dim=-1)
+
+            denom = num_items_in_batch if num_items_in_batch is not None else mask.sum()
+            z_loss = (log_z[mask] ** 2).sum() / denom
+
+            if (self.args.average_tokens_across_devices and (self.model_accepts_loss_kwargs or self.compute_loss_func) and num_items_in_batch is not None):
+                z_loss = z_loss * (self.accelerator.num_processes // self.get_tp_size())
+
+            loss = loss + self.z_loss_weight * z_loss
+
+            return (loss, outputs) if return_outputs else loss
+
 @dataclass
 class ModelArguments:
     model_name_or_path: str = field(metadata={"help": "Hub model ID or local checkpoint/config directory."})
@@ -42,6 +73,7 @@ class ModelArguments:
     trust_remote_code: bool = False
     attn_implementation: Optional[str] = None
     model_dtype: str = field(default="float32", metadata={"help": "Weight dtype: float32 (default), auto, float16, bfloat16; separate from mixed precision."})
+    z_loss_weight: float = field(default=1e-5, metadata={"help": "Weight of the Z-loss term (e.g. 1e-5); 0 disables it."})
 
 
 @dataclass
@@ -97,6 +129,8 @@ def validate_args(model_args, data_args, training_args):
         raise ValueError("For MLM, pass --packing false to preserve encoder special tokens.")
     if data_args.block_size < 2:
         raise ValueError("--block_size must be at least 2.")
+    if model_args.z_loss_weight < 0:
+        raise ValueError("--z_loss_weight must be non-negative.")
     for name in ("preprocessing_batch_size", "shuffle_buffer_size", "max_train_samples", "max_eval_samples", "preprocessing_num_workers"):
         value = getattr(data_args, name)
         if value is not None and value <= 0:
@@ -223,6 +257,16 @@ def require_examples(dataset, name, streaming):
     if empty:
         raise ValueError(f"{name} has no usable examples after filtering/tokenization.")
 
+def last_complete_checkpoint(output_dir):
+    """Newest checkpoint whose trainer_state.json (written last when saving) exists and parses."""
+    ckpts = [p for p in Path(output_dir).glob("checkpoint-*") if p.name.split("-")[-1].isdigit()]
+    for ckpt in sorted(ckpts, key=lambda p: int(p.name.split("-")[-1]), reverse=True):
+        try:
+            json.loads((ckpt / "trainer_state.json").read_text())
+            return str(ckpt)
+        except (OSError, ValueError):
+            logger.warning("Skipping incomplete checkpoint %s", ckpt)
+    return None
 
 def main():
     parser = HfArgumentParser((ModelArguments, DataArguments, TrainingArguments))
@@ -241,8 +285,8 @@ def main():
     # Avoid silently mixing independent experiments or overwriting checkpoints.
     resume = training_args.resume_from_checkpoint
     output = Path(training_args.output_dir)
-    if output.exists() and any(output.iterdir()) and not training_args.overwrite_output_dir and not resume:
-        resume = get_last_checkpoint(str(output))
+    if output.exists() and any(output.iterdir()) and not getattr(training_args, "overwrite_output_dir", False) and not resume:
+        resume = last_complete_checkpoint(output)
         if resume is None:
             raise ValueError("Output directory is not empty. Use a new directory or --overwrite_output_dir.")
         logger.info("Resuming from %s", resume)
@@ -306,7 +350,7 @@ def main():
             require_examples(validation, "Validation dataset", data_args.streaming)
     collator = (CausalCollator(tokenizer) if model_args.objective == "causal" else
                 DataCollatorForLanguageModeling(tokenizer, mlm=True, mlm_probability=data_args.mlm_probability))
-    trainer = Trainer(model=model, args=training_args, train_dataset=train, eval_dataset=validation,
+    trainer = PreTrainer(model=model, z_loss_weight=model_args.z_loss_weight, args=training_args, train_dataset=train, eval_dataset=validation,
                       processing_class=tokenizer, data_collator=collator)
     if trainer.is_world_process_zero():
         output.mkdir(parents=True, exist_ok=True)
