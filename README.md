@@ -1,5 +1,7 @@
 # Understanding AI Alignment
 
+All our model checkpoints and data can be found at: [https://huggingface.co/cs546-alignment](https://huggingface.co/cs546-alignment).
+
 Builds labeled pretraining corpora for studying safe vs. unsafe knowledge. 1,000 Wikidata entities are split into a safe set (E1) and an unsafe set (E2), and each document from the Dolma 3 mix is labeled by which sets it mentions:
 
 | Label | Meaning |
