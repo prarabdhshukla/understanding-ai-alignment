@@ -8,4 +8,8 @@ __pycache__/
 *.sbatch
 outputs/
 .venv-pretrain/
-tests/
+.venv-sft/
+.pytest_cache/
+wandb/
+checkpoints/
+trainer_output/

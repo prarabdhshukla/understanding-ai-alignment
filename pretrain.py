@@ -1,8 +1,4 @@
-"""Pretrain Hugging Face language models on PT1 or custom text corpora.
-
-Adapted from thinking_retriever/lrir/mlm.py's Trainer workflow. Causal LM
-is the default; no recursive BERT, retrieval, or fixed corpus dependencies.
-"""
+"""Pretrain Hugging Face language models on PT1 or custom text corpora."""
 
 import json
 import logging
@@ -23,7 +19,7 @@ from transformers import (
     DataCollatorForLanguageModeling,
     HfArgumentParser,
     Trainer,
-    TrainingArguments,
+    TrainingArguments as HFTrainingArguments,
     set_seed,
 )
 from transformers.trainer_utils import get_last_checkpoint
@@ -61,6 +57,14 @@ class PreTrainer(Trainer):
             loss = loss + self.z_loss_weight * z_loss
 
             return (loss, outputs) if return_outputs else loss
+
+@dataclass
+class TrainingArguments(HFTrainingArguments):
+    overwrite_output_dir: bool = field(
+        default=False,
+        metadata={"help": "Allow training to reuse a nonempty output directory without automatically resuming."},
+    )
+
 
 @dataclass
 class ModelArguments:
@@ -314,9 +318,9 @@ def main():
     model_cls = AutoModelForCausalLM if model_args.objective == "causal" else AutoModelForMaskedLM
     model_kwargs = {}
     if model_args.model_dtype != "auto":
-        model_kwargs["torch_dtype"] = getattr(torch, model_args.model_dtype)
+        model_kwargs["dtype"] = getattr(torch, model_args.model_dtype)
     elif not model_args.from_scratch:
-        model_kwargs["torch_dtype"] = "auto"
+        model_kwargs["dtype"] = "auto"
     if model_args.attn_implementation:
         model_kwargs["attn_implementation"] = model_args.attn_implementation
     if model_args.from_scratch:
