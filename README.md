@@ -73,8 +73,8 @@ supported. The tokenizer is always loaded, including for random initialization.
 ### Environment
 
 Use a **separate environment** from the corpus/entity-linking pipeline. ReFinED
-pins Transformers <=4.36.2 in `requirements.txt`; training uses the newer
-Transformers 4.x stack in `requirements-pretrain.txt`. Do not install the two
+pins Transformers <=4.36.2 in `requirements.txt`; training uses
+Transformers 5.17.0 in `requirements-pretrain.txt`. Do not install the two
 requirements files together.
 
 ```bash
@@ -240,7 +240,7 @@ All arguments can alternatively be supplied as a single flat JSON object:
 `python pretrain.py path/to/config.json`. Training always runs when the script
 is invoked; `--do_train` is unnecessary. Optimizer, mixed-precision, and
 distributed behavior follow the
-[Transformers Trainer documentation](https://huggingface.co/docs/transformers/v4.57.1/en/main_classes/trainer);
+[Transformers Trainer documentation](https://huggingface.co/docs/transformers/v5.17.0/en/main_classes/trainer);
 streaming follows the [Datasets streaming API](https://huggingface.co/docs/datasets/v4.4.1/en/stream).
 
 ## Build augmented pretraining and question-only SFT datasets

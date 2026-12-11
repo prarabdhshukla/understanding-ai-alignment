@@ -5,7 +5,7 @@ pyarrow>=14
 zstandard>=0.22
 # Publishing / remote loading verification (also usable in the training env).
 datasets>=4.4.1,<5
-huggingface_hub>=0.36,<1
+huggingface_hub>=0.36,<2
 PyYAML>=6
 # Token counts use a local tokenizer.json; no model weights are downloaded.
 tokenizers>=0.15.2

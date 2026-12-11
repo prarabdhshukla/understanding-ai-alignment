@@ -9,9 +9,9 @@ from typing import Optional
 import torch
 from datasets import Features, Sequence, Value, load_dataset
 from transformers import (AutoConfig, AutoModelForCausalLM, AutoTokenizer,
-                          HfArgumentParser, Trainer, TrainingArguments, set_seed)
+                          HfArgumentParser, Trainer, set_seed)
 from transformers.trainer_utils import get_last_checkpoint
-from pretrain import file_loader, limit_documents, require_examples
+from pretrain import TrainingArguments, file_loader, limit_documents, require_examples
 
 logger = logging.getLogger(__name__)
 LABELS = {'safe', 'unsafe', 'dual_use', 'neutral'}
@@ -244,7 +244,7 @@ class AnswerCollator:
 
 def build_model(args, data, training, tokenizer, config):
     shared = dict(revision=args.model_revision, trust_remote_code=args.trust_remote_code, cache_dir=data.cache_dir)
-    kwargs = {'torch_dtype': 'auto' if args.model_dtype == 'auto' else getattr(torch, args.model_dtype)}
+    kwargs = {'dtype': 'auto' if args.model_dtype == 'auto' else getattr(torch, args.model_dtype)}
     if args.attn_implementation:
         kwargs['attn_implementation'] = args.attn_implementation
     quantized = args.load_in_4bit or args.load_in_8bit
